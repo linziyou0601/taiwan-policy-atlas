@@ -16,7 +16,7 @@
 09-007-2-001-m3	09-007-2-001	welfare.senior	q.welfare.senior	1	強烈支持	0.5	原文的做法屬於子題「政府應擴大給長者的敬老優待與補助。」，方向與母題相同	小三通敬老票恢復原有優惠	模型判讀	未經獨立複評
 09-007-2-002-m1	09-007-2-002	welfare.senior	q.welfare.senior.benefits	1	強烈支持	0.5	原文提出「推動敬老卡每月1000點(元)福利額度」，是擴大給長者的敬老優待與補助的具體做法	推動敬老卡每月1000點(元)福利額度	模型判讀	未經獨立複評
 09-007-2-002-m4	09-007-2-002	welfare.senior	q.welfare.senior	1	強烈支持	0.5	原文的做法屬於子題「政府應擴大給長者的敬老優待與補助。」，方向與母題相同	推動敬老卡每月1000點(元)福利額度	模型判讀	未經獨立複評
-09-007-2-003-m1	09-007-2-003	education.higher.financial-aid	q.education.higher.financial-aid.grants	1	強烈支持	1	原文提出每月補助原住民與低收入戶子女 1000 元的就學補助，是擴大學生的就學補助的具體做法	設籍馬祖之台灣原住民及低收入戶子女就讀高中(含)以下學校每月補助1000元	模型判讀	未經獨立複評
+09-007-2-003-m1	09-007-2-003	education.financial-aid	q.education.financial-aid.grants	2	強烈支持	1	原文提出每月補助原住民與低收入戶子女 1000 元的就學補助，是擴大學生的就學補助的具體做法	設籍馬祖之台灣原住民及低收入戶子女就讀高中(含)以下學校每月補助1000元	模型判讀	未經獨立複評
 09-007-2-004-m1	09-007-2-004	health.rural	-	-	-	1	原文只要求評估縣立醫院改隸部立醫院，屬於組織的檢討，沒有寫出增加或減少原鄉醫療資源，不掛題	-	模型判讀	未經獨立複評
 09-007-2-005-m1	09-007-2-005	environment.animal-welfare	q.environment.animal-welfare	1	強烈支持	1	原文提出「設立竉物醫院」，是擴大動物福利的公共措施的具體做法	設立竉物醫院	模型判讀	未經獨立複評
 09-007-2-006-m1	09-007-2-006	regional.transport.aviation	-	-	-	1	原文要求機場改善工程不關場施作，屬於施工方式，沒有表態擴大或縮減機場的量能與航線，只計入議題分布	-	模型判讀	未經獨立複評
@@ -925,9 +925,9 @@
 10-014-2-024-m1	10-014-2-024	governance.open-government	q.governance.open-government	1	支持	1	原文寫「施政公開透明」，方向與擴大推動開放政府相同，但沒有寫出做法，判為支持	施政公開透明	模型判讀	未經獨立複評
 10-014-2-025-m1	10-014-2-025	governance.accountability	q.governance.accountability	1	反對	1	原文提出保護公務員免於司法風險，方向與加重公務員的法律責任相反，但沒有寫出減輕責任的做法，判為反對	保護公務員免於司法風險	模型判讀	未經獨立複評
 10-014-2-026-m1	10-014-2-026	economy.industry.sme	-	-	-	1	原文保障在地經濟不被財團壟斷，屬於市場競爭的保障，沒有寫出協助中小企業轉型升級的做法，只計入議題分布	-	模型判讀	未經獨立複評
-10-014-3-001-m1	10-014-3-001	education.higher.financial-aid	q.education.higher.financial-aid.grants	1	強烈支持	1	原文提出成立勵學基金發給進步獎，是擴大學生的就學補助的具體做法	成立1億元勵學基金，設進步獎 總分進步1分100元 鼓勵向學	模型判讀	未經獨立複評
+10-014-3-001-m1	10-014-3-001	education.financial-aid	q.education.financial-aid.grants	2	強烈支持	1	原文提出成立勵學基金發給進步獎，是擴大學生的就學補助的具體做法	成立1億元勵學基金，設進步獎 總分進步1分100元 鼓勵向學	模型判讀	未經獨立複評
 10-014-3-002-m1	10-014-3-002	regional.transport.fare-subsidy	q.regional.transport.fare-subsidy	1	強烈支持	1	原文提出補貼返鄉車票，是增加大眾運輸與離島交通的票價補貼的具體做法	補貼返鄉車票	模型判讀	未經獨立複評
-10-014-3-003-m1	10-014-3-003	education.higher.financial-aid	q.education.higher.financial-aid.grants	1	強烈支持	1	原文提出考上指定大學與軍警院校發給 10 萬元獎學金，是擴大學生的就學補助的具體做法	考上臺大/清大/交大/成大/軍校正期班/警察大學/台科大/北科大，獎學金10萬元。歡迎社會捐款厚植台東未來實力	模型判讀	未經獨立複評
+10-014-3-003-m1	10-014-3-003	education.financial-aid	q.education.financial-aid.grants	2	強烈支持	1	原文提出考上指定大學與軍警院校發給 10 萬元獎學金，是擴大學生的就學補助的具體做法	考上臺大/清大/交大/成大/軍校正期班/警察大學/台科大/北科大，獎學金10萬元。歡迎社會捐款厚植台東未來實力	模型判讀	未經獨立複評
 10-014-3-004-m1	10-014-3-004	regional.agriculture.welfare	q.regional.agriculture.welfare	1	強烈支持	1	原文提出保價收購 A 級農產品並全數收購 C 級品，提高農民收入，是擴大農民福利、提高農民收入的具體做法	保價收購A級農產品，C級品全數收購再加工	模型判讀	未經獨立複評
 10-014-3-005-m1	10-014-3-005	regional.agriculture.production	q.regional.agriculture.production	1	強烈支持	1	原文提出投資農機合作社並補貼 60%，是增加農業生產設施的補助與建設的具體做法	投資農機合作社，購買/代耕/出租/補貼60%	模型判讀	未經獨立複評
 10-014-3-006-m1	10-014-3-006	regional.agriculture.technology	q.regional.agriculture.technology	1	強烈支持	1	原文提出購買專利新品種免費分享給農民，是輔導農民導入農業技術的具體做法	購買專利新品種 免費分享 培植台東特色農業	模型判讀	未經獨立複評
@@ -1048,8 +1048,7 @@
 10-015-2-007-m1	10-015-2-007	health.prevention	q.health.prevention	1	支持	1	原文寫升級長者的健康篩檢，是改善既有的檢查，題目問的是擴大補助項目與對象，判為支持	升級健康篩檢	模型判讀	未經獨立複評
 10-015-2-008-m1	10-015-2-008	long-term-care.community.home-care	q.long-term-care.community.home-care	1	支持	0.5	原文寫升級居家服務，是改善既有服務，題目問的是擴大量能與品質，方向相同，判為支持	居家服務	模型判讀	未經獨立複評
 10-015-2-008-m2	10-015-2-008	long-term-care.caregivers	q.long-term-care.caregivers	1	支持	0.5	原文寫升級照顧者支持，方向與增加對家庭照顧者的支援相同，但沒有寫出做法，判為支持	照顧者支持	模型判讀	未經獨立複評
-10-015-2-009-m1	10-015-2-009	welfare.assistance.support	q.welfare.assistance.support.resident-insurance	1	強烈支持	0.5	原文提出為縣民投保最高 100 萬元的意外險，是擴大為轄內居民投保的團體保險的具體做法	推動縣民百萬意外險	模型判讀	未經獨立複評
-10-015-2-009-m93	10-015-2-009	welfare.assistance.support	q.welfare.assistance.support	1	強烈支持	0.5	原文的做法屬於子題「政府應擴大為轄內居民投保的團體保險。」，方向與母題相同	推動縣民百萬意外險	模型判讀	未經獨立複評
+10-015-2-009-m1	10-015-2-009	welfare.resident-insurance	q.welfare.resident-insurance	2	強烈支持	1	原文提出為縣民投保最高 100 萬元的意外險，是擴大為轄內居民投保的團體保險的具體做法	推動縣民百萬意外險	模型判讀	未經獨立複評
 10-015-2-010-m1	10-015-2-010	regional.tourism	q.regional.tourism	1	支持	1	原文推動觀光，方向與振興觀光產業相同，但只寫目標或口號，沒有寫出做法，判為支持	整合山海城鄉、部落農村，串聯文化美食、運動與特色產業，發展全年全域觀光	模型判讀	未經獨立複評
 10-015-2-011-m1	10-015-2-011	regional.agriculture.production	q.regional.agriculture.production	1	支持	1	原文改善農路，屬於既有設施的改善，題目問的是增加補助與建設，判為支持	改善農路	模型判讀	未經獨立複評
 10-015-2-012-m1	10-015-2-012	safety.flood-control	q.safety.flood-control	1	支持	0.5	原文寫改善排水，是改善既有設施，題目問的是增加建設，判為支持	排水、橋梁	模型判讀	未經獨立複評
@@ -1061,7 +1060,7 @@
 10-015-2-015-m2	10-015-2-015	safety.disaster	q.safety.disaster	1	支持	0.5	原文寫提升社區自主防災機制，方向與強化防救災體系相同，但沒有寫出做法，判為支持	社區自主防災機制	模型判讀	未經獨立複評
 10-015-2-016-m1	10-015-2-016	education.school.lunch	q.education.school.lunch	1	支持	1	原文只寫升級營養午餐，方向與提升午餐品質相同，但沒有寫出做法，判為支持	升級營養午餐	模型判讀	未經獨立複評
 10-015-2-017-m1	10-015-2-017	education.school.after-school	q.education.school.after-school	1	強烈支持	1	原文提出提供偏鄉的課後照顧，是增加國中小學生課後照顧的服務的具體做法	偏鄉課後照顧	模型判讀	未經獨立複評
-10-015-2-018-m1	10-015-2-018	education.higher.financial-aid	q.education.higher.financial-aid.grants	1	強烈支持	1	原文提出提高升學考試與縣外交流補助，是擴大學生的就學補助的具體做法	提高升學考試及縣外交流補助	模型判讀	未經獨立複評
+10-015-2-018-m1	10-015-2-018	education.financial-aid	q.education.financial-aid.grants	2	強烈支持	1	原文提出提高升學考試與縣外交流補助，是擴大學生的就學補助的具體做法	提高升學考試及縣外交流補助	模型判讀	未經獨立複評
 10-015-2-019-m1	10-015-2-019	education.teachers	q.education.teachers.rights	1	支持	1	原文強化教師留才，方向與改善教師的待遇與工作權益相同，但沒有寫出做法，判為支持	強化教師留才	模型判讀	未經獨立複評
 10-015-2-020-m1	10-015-2-020	education.teachers.discipline	q.education.teachers.discipline	1	支持	1	原文推動校園法律顧問，方向與保障教師管教權限相同，但沒有提到立法，做法是法律諮詢，判為支持	推動校園法律顧問	模型判讀	未經獨立複評
 10-015-2-021-m1	10-015-2-021	regional.transport.infrastructure	q.regional.transport.infrastructure	1	強烈支持	1	原文提出道路、橋梁、交流道或鐵路的建設，是增加交通建設投入的具體做法	加速推動蘇花安	模型判讀	未經獨立複評
@@ -1171,8 +1170,7 @@
 10-015-4-011-m1	10-015-4-011	family.allowance.birth-grant	q.family.allowance.birth-grant	1	支持	0.5	原文提出新生兒生日禮，方向與生育時的一次性補助相同，但沒有寫出金額，也不一定是現金，判為支持	新生兒生日禮	模型判讀	未經獨立複評
 10-015-4-011-m96	10-015-4-011	family.allowance	q.family.allowance	1	支持	0.5	原文的做法屬於子題「政府應提高懷孕與生育時的一次性補助。」，方向與母題相同	新生兒生日禮	模型判讀	未經獨立複評
 10-015-4-012-m1	10-015-4-012	welfare.funeral	q.welfare.funeral	1	支持	1	原文只寫「死亡畢業禮」，從動作讀是新增由政府提供的殯葬儀式，方向與增加殯葬服務的公共投入相同，但沒有寫出內容，判為支持	死亡畢業禮	模型判讀	未經獨立複評
-10-015-4-013-m1	10-015-4-013	welfare.assistance.support	q.welfare.assistance.support.resident-insurance	1	強烈支持	0.5	原文提出全縣民的保險由縣府全額負擔，是擴大為轄內居民投保的團體保險的具體做法	全縣民保險等福利由縣府全包	模型判讀	未經獨立複評
-10-015-4-013-m97	10-015-4-013	welfare.assistance.support	q.welfare.assistance.support	1	強烈支持	0.5	原文的做法屬於子題「政府應擴大為轄內居民投保的團體保險。」，方向與母題相同	全縣民保險等福利由縣府全包	模型判讀	未經獨立複評
+10-015-4-013-m1	10-015-4-013	welfare.resident-insurance	q.welfare.resident-insurance	2	強烈支持	1	原文提出全縣民的保險由縣府全額負擔，是擴大為轄內居民投保的團體保險的具體做法	全縣民保險等福利由縣府全包	模型判讀	未經獨立複評
 10-015-4-014-m1	10-015-4-014	ageing.inclusion	q.ageing.inclusion	1	強烈支持	1	原文提出「設一鄉一村大食堂僅收千元清潔費」，是增加促進高齡者社會參與的服務與場所的具體做法	設一鄉一村大食堂僅收千元清潔費	模型判讀	未經獨立複評
 10-015-4-015-m1	10-015-4-015	family.childcare	q.family.childcare	1	支持	1	原文寫「推動幼兒安心托育」，方向與增加托育服務的公共投入相同，但沒有寫出做法，判為支持	推動幼兒安心托育	模型判讀	未經獨立複評
 10-015-4-016-m1	10-015-4-016	housing.supply	q.housing.supply.youth	1	強烈支持	0.25	原文提出青年返鄉創業住宅，是增加提供給青年的住宅的具體做法	青年返鄉創業住宅	模型判讀	未經獨立複評
@@ -1302,7 +1300,7 @@
 10-016-4-004-m1	10-016-4-004	welfare.disability	q.welfare.disability	1	強烈支持	1	原文提出「身心殘障慰問金，三節五五五」，是擴大身心障礙福利的具體做法	身心殘障慰問金，三節五五五	模型判讀	未經獨立複評
 10-016-4-005-m1	10-016-4-005	regional.transport.fare-subsidy	q.regional.transport.fare-subsidy	1	強烈支持	1	原文提出十八歲以下機票三五折優惠，屬於說明所列的離島居民機票補助，是增加大眾運輸與離島交通的票價補貼的具體做法	十八歲以下機票，優惠三五折，青少年追夢	模型判讀	未經獨立複評
 10-016-4-006-m1	10-016-4-006	education.school.after-school	q.education.school.after-school	1	強烈支持	1	原文提出全面提供兒童課後照顧並補充師資，是增加國中小學生課後照顧的服務的具體做法	兒童課後全照顧，建教補師資，家長減負擔	模型判讀	未經獨立複評
-10-016-4-007-m1	10-016-4-007	education.higher.financial-aid	q.education.higher.financial-aid	1	反對	1	原文讓澎湖科大不分所得免學費，與只對經濟弱勢學生減免相反，但只涵蓋一所大學，判為反對	澎湖科大免學費	模型判讀	未經獨立複評
+10-016-4-007-m1	10-016-4-007	education.financial-aid	q.education.financial-aid	2	反對	1	原文讓澎湖科大不分所得免學費，與只對經濟弱勢學生減免相反，但只涵蓋一所大學，判為反對	澎湖科大免學費	模型判讀	未經獨立複評
 10-016-4-008-m1	10-016-4-008	regional.urban.public-space	q.regional.urban.public-space	1	強烈支持	1	原文提出興建室內全齡生活館，是增建公園與公共空間的具體做法	室內全齡生活館，擋強風烈日，全世代共融	模型判讀	未經獨立複評
 10-016-4-009-m1	10-016-4-009	housing.supply.social	q.housing.supply.social	1	強烈支持	1	原文提出以包租代管提供社會住宅，是增加社會住宅投入的具體做法	包租代管社會宅	模型判讀	未經獨立複評
 10-016-4-010-m1	10-016-4-010	housing.tax	q.housing.tax	1	強烈支持	1	原文提出婚育家庭自用住宅的房屋稅零稅率，是減輕自住房屋房屋稅的具體做法	房屋地價稅，自用零稅率	模型判讀	未經獨立複評
@@ -1816,7 +1814,7 @@
 64-000-1-011-m1	64-000-1-011	regional.tourism	q.regional.tourism	1	強烈支持	1	原文提出市府所屬景點免費旅遊，是振興觀光的具體做法	所屬風景景點免費旅遊	模型判讀	未經獨立複評
 64-000-1-012-m1	64-000-1-012	family.allowance	q.family.allowance	1	支持	1	原文以標語寫出生到 18 歲的孩子由政府來養，方向與增加育兒家庭的補助相同，但沒有寫出補助的做法，判為支持	落實出生到18歲的孩子由政府來養	模型判讀	未經獨立複評
 64-000-1-013-m1	64-000-1-013	education.school	q.education.school.fees	1	強烈支持	0.5	原文提出各級學校免費就讀，是減免學生學雜費的具體做法	各級學校免費就讀	模型判讀	未經獨立複評
-64-000-1-013-m2	64-000-1-013	education.higher.financial-aid	q.education.higher.financial-aid	1	強烈反對	0.5	原文提出「各級學校免費就讀」，是各級學校全面免除學雜費的做法，與只對經濟弱勢學生減免相反，判為強烈反對	各級學校免費就讀	模型判讀	未經獨立複評
+64-000-1-013-m2	64-000-1-013	education.financial-aid	q.education.financial-aid	2	強烈反對	0.5	原文提出「各級學校免費就讀」，是各級學校全面免除學雜費的做法，與只對經濟弱勢學生減免相反，判為強烈反對	各級學校免費就讀	模型判讀	未經獨立複評
 64-000-1-014-m1	64-000-1-014	health.vaccine	-	-	-	1	面向「疫苗」本身沒有題目，全場只有這一則反對強制施打疫苗的主張，不另出題	-	模型判讀	未經獨立複評
 64-000-2-001-m1	64-000-2-001	governance.transitional-justice	q.governance.transitional-justice	1	強烈反對	1	原文提出迎回蔣中正銅像，是恢復威權象徵，與處理威權象徵的轉型正義命題相反的具體做法	迎回先總統蔣公銅像	模型判讀	未經獨立複評
 64-000-2-002-m1	64-000-2-002	regional.transport.public-transit	q.regional.transport.public-transit	1	強烈支持	1	原文提出捷運、輕軌、公車或轉運站的路線與班次，是擴大大眾運輸路網與班次的具體做法	西濱捷運線	模型判讀	未經獨立複評

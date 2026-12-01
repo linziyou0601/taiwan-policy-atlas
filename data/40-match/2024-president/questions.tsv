@@ -40,7 +40,7 @@ q.economy.industry.sme	economy.industry.sme	-	政府應以資金、技術與人�
 q.economy.industry.tech	economy.industry.tech	-	政府應以產業政策扶植半導體、人工智慧等科技產業。	產業政策指以補助、租稅或公共投資支持特定產業發展。	-	1	全部	1
 q.economy.tax.wage-credit	economy.tax.wage-credit	-	企業為員工加薪時，政府應讓企業抵減所得稅。	指企業加薪的支出可以按比例抵減應繳的營利事業所得稅。	-	1	全部	1
 q.education.curriculum.review	education.curriculum.review	-	政府應重新檢討十二年國民基本教育課程綱要。	課綱指十二年國民基本教育課程綱要，於 108 學年度起實施。	-	1	全部	1
-q.education.higher.financial-aid.need-based	education.higher.financial-aid	-	政府應提高對經濟弱勢大專學生的助學補助。	弱勢助學指政府依家庭所得補助經濟弱勢學生的學雜費與生活費。	-	1	全部	1
+q.education.financial-aid.need-based	education.financial-aid	-	政府應提高對經濟弱勢大專學生的助學補助。	弱勢助學指政府依家庭所得補助經濟弱勢學生的學雜費與生活費。	-	1	全部	2
 q.education.higher.overseas	education.higher.overseas	-	政府應增加學生海外學習的補助。	海外學習包括出國留學、交換學生與海外研習，補助包括獎學金與專門設立的基金。	-	1	全部	1
 q.education.higher.private-tuition	education.higher.private-tuition	-	政府應補助私立大專院校學生的學雜費。	私立大專院校的學雜費通常高於公立學校。	-	1	全部	1
 q.education.higher.private-tuition.amount	education.higher.private-tuition	q.education.higher.private-tuition	私立大專院校學雜費的補助應達每年 5 萬元。	子題問補助金額，只在你對母題沒有表示不同意時出現。	中立、同意、非常同意	0.5	全部	1

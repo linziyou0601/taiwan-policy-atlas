@@ -174,6 +174,20 @@ q.education.character-no-presupposition	q.education.character	no-presupposition	
 q.education.character-plain-language	q.education.character	plain-language	通過	題幹用到的專有名詞在說明欄解釋：品德教育指培養學生誠實、尊重、負責等品格與道德的教學。	-	模型判讀	未經獨立複評
 q.education.character-single-proposition	q.education.character	single-proposition	通過	題幹只問加強學校的「品德教育」這一個政策方向	-	模型判讀	未經獨立複評
 q.education.character-uniform-terms	q.education.character	uniform-terms	通過	對象用詞對應詞表的「品德教育」，與配題主張的對象欄使用同一個詞	-	模型判讀	未經獨立複評
+q.education.financial-aid-answerable	q.education.financial-aid	answerable	通過	題幹是中央政府施行的選擇性減免，主張全面免學雜費的人可選不同意，主張只照顧弱勢的人可選同意，說明並列兩種主張，沒有暗示哪一方正確	教育部〈大專校院弱勢學生助學計畫〉（家庭年所得 70 萬元以下）；教育部十二年國民基本教育高中免學費方案（2014 年 8 月至 2024 年 1 月，家庭年所得 148 萬元以下的高中學生免學費）	模型判讀	未經獨立複評
+q.education.financial-aid-no-evaluative-words	q.education.financial-aid	no-evaluative-words	通過	題幹與說明沒有褒貶、情緒或誇飾用語，已比對評價詞清單（大力、積極、有效、合理、荒謬、偉大、徹底、全力、務實、堅定、堅持、持續、亂象、失敗、美好、驚人、超低、神山、最好、最差）	-	模型判讀	未經獨立複評
+q.education.financial-aid-no-identity	q.education.financial-aid	no-identity	通過	題幹與說明不含 2022 平地原住民縣市議員選舉參選者的姓名、族名、黨名與 aliases.tsv 登錄的詞，也不含參選者自訂的計畫名稱	-	模型判讀	未經獨立複評
+q.education.financial-aid-no-presupposition	q.education.financial-aid	no-presupposition	通過	題幹只陳述要表態的政策，沒有把有爭議的事實寫成前提	-	模型判讀	未經獨立複評
+q.education.financial-aid-plain-language	q.education.financial-aid	plain-language	通過	說明解釋學雜費與選擇性減免的意思	-	模型判讀	未經獨立複評
+q.education.financial-aid-single-proposition	q.education.financial-aid	single-proposition	通過	題目只問學雜費減免要不要限於經濟弱勢的學生	-	模型判讀	未經獨立複評
+q.education.financial-aid-uniform-terms	q.education.financial-aid	uniform-terms	通過	對象使用詞表的「學雜費」	-	模型判讀	未經獨立複評
+q.education.financial-aid.student-aid-answerable	q.education.financial-aid.student-aid	answerable	通過	題幹以「應」詢問是否採行一個政策方向，支持者可選同意、反對者可選不同意，題幹與說明都沒有暗示哪一方正確	-	模型判讀	未經獨立複評
+q.education.financial-aid.student-aid-no-evaluative-words	q.education.financial-aid.student-aid	no-evaluative-words	通過	題幹與說明沒有褒貶、情緒或誇飾用語，已比對評價詞清單（大力、積極、有效、合理、荒謬、偉大、徹底、全力、務實、堅定、堅持、持續、亂象、失敗、美好、驚人、超低、神山、最好、最差）	-	模型判讀	未經獨立複評
+q.education.financial-aid.student-aid-no-identity	q.education.financial-aid.student-aid	no-identity	通過	題幹與說明不含 2022 平地原住民縣市議員選舉參選者的姓名、族名、黨名與 aliases.tsv 登錄的詞，也不含參選者自訂的計畫名稱	-	模型判讀	未經獨立複評
+q.education.financial-aid.student-aid-no-presupposition	q.education.financial-aid.student-aid	no-presupposition	通過	題幹只陳述要表態的政策，沒有把有爭議的事實寫成前提；現況只寫在說明欄	-	模型判讀	未經獨立複評
+q.education.financial-aid.student-aid-plain-language	q.education.financial-aid.student-aid	plain-language	通過	題幹用到的專有名詞在說明欄解釋：就學補助指政府發給學生的獎學金、助學金與就學費用補助，包括依身分、成績、表現或家庭經濟狀況發給的項目。	-	模型判讀	未經獨立複評
+q.education.financial-aid.student-aid-single-proposition	q.education.financial-aid.student-aid	single-proposition	通過	題幹只問「擴大原住民學生的就學補助」這一個政策方向	-	模型判讀	未經獨立複評
+q.education.financial-aid.student-aid-uniform-terms	q.education.financial-aid.student-aid	uniform-terms	通過	題幹與說明的對象用詞對應詞表的「就學補助」；依家庭經濟狀況發給的「弱勢助學」在說明中列為就學補助的一部分，兩者都是配題主張對象欄中屬於本面向的名稱	-	模型判讀	未經獨立複評
 q.education.food-agri-answerable	q.education.food-agri	answerable	通過	題幹以「應」詢問是否採行一個政策方向，支持者可選同意、反對者可選不同意，題幹與說明都沒有暗示哪一方正確	-	模型判讀	未經獨立複評
 q.education.food-agri-no-evaluative-words	q.education.food-agri	no-evaluative-words	通過	題幹與說明沒有褒貶、情緒或誇飾用語，已比對評價詞清單（大力、積極、有效、合理、荒謬、偉大、徹底、全力、務實、堅定、堅持、持續、亂象、失敗、美好、驚人、超低、神山、最好、最差）	-	模型判讀	未經獨立複評
 q.education.food-agri-no-identity	q.education.food-agri	no-identity	通過	題幹與說明不含 2022 平地原住民縣市議員選舉參選者的姓名、族名、黨名與 aliases.tsv 登錄的詞，也不含參選者自訂的計畫名稱	-	模型判讀	未經獨立複評
@@ -181,20 +195,6 @@ q.education.food-agri-no-presupposition	q.education.food-agri	no-presupposition	
 q.education.food-agri-plain-language	q.education.food-agri	plain-language	通過	題幹用到的專有名詞在說明欄解釋：食農教育	-	模型判讀	未經獨立複評
 q.education.food-agri-single-proposition	q.education.food-agri	single-proposition	通過	題幹只問「擴大推動食農教育」這一個政策方向，學校與社區是實施的場所	-	模型判讀	未經獨立複評
 q.education.food-agri-uniform-terms	q.education.food-agri	uniform-terms	通過	對象用詞對應詞表的「食農教育」，與配題主張的對象欄使用同一個詞	-	模型判讀	未經獨立複評
-q.education.higher.financial-aid-answerable	q.education.higher.financial-aid	answerable	通過	題幹是中央政府施行的選擇性減免，主張全面免學雜費的人可選不同意，主張只照顧弱勢的人可選同意，說明並列兩種主張，沒有暗示哪一方正確	教育部〈大專校院弱勢學生助學計畫〉（家庭年所得 70 萬元以下）；教育部十二年國民基本教育高中免學費方案（2014 年 8 月至 2024 年 1 月，家庭年所得 148 萬元以下的高中學生免學費）	模型判讀	未經獨立複評
-q.education.higher.financial-aid-no-evaluative-words	q.education.higher.financial-aid	no-evaluative-words	通過	題幹與說明沒有褒貶、情緒或誇飾用語，已比對評價詞清單（大力、積極、有效、合理、荒謬、偉大、徹底、全力、務實、堅定、堅持、持續、亂象、失敗、美好、驚人、超低、神山、最好、最差）	-	模型判讀	未經獨立複評
-q.education.higher.financial-aid-no-identity	q.education.higher.financial-aid	no-identity	通過	題幹與說明不含 2022 平地原住民縣市議員選舉參選者的姓名、族名、黨名與 aliases.tsv 登錄的詞，也不含參選者自訂的計畫名稱	-	模型判讀	未經獨立複評
-q.education.higher.financial-aid-no-presupposition	q.education.higher.financial-aid	no-presupposition	通過	題幹只陳述要表態的政策，沒有把有爭議的事實寫成前提	-	模型判讀	未經獨立複評
-q.education.higher.financial-aid-plain-language	q.education.higher.financial-aid	plain-language	通過	說明解釋學雜費與選擇性減免的意思	-	模型判讀	未經獨立複評
-q.education.higher.financial-aid-single-proposition	q.education.higher.financial-aid	single-proposition	通過	題目只問學雜費減免要不要限於經濟弱勢的學生	-	模型判讀	未經獨立複評
-q.education.higher.financial-aid-uniform-terms	q.education.higher.financial-aid	uniform-terms	通過	對象使用詞表的「學雜費」	-	模型判讀	未經獨立複評
-q.education.higher.financial-aid.student-aid-answerable	q.education.higher.financial-aid.student-aid	answerable	通過	題幹以「應」詢問是否採行一個政策方向，支持者可選同意、反對者可選不同意，題幹與說明都沒有暗示哪一方正確	-	模型判讀	未經獨立複評
-q.education.higher.financial-aid.student-aid-no-evaluative-words	q.education.higher.financial-aid.student-aid	no-evaluative-words	通過	題幹與說明沒有褒貶、情緒或誇飾用語，已比對評價詞清單（大力、積極、有效、合理、荒謬、偉大、徹底、全力、務實、堅定、堅持、持續、亂象、失敗、美好、驚人、超低、神山、最好、最差）	-	模型判讀	未經獨立複評
-q.education.higher.financial-aid.student-aid-no-identity	q.education.higher.financial-aid.student-aid	no-identity	通過	題幹與說明不含 2022 平地原住民縣市議員選舉參選者的姓名、族名、黨名與 aliases.tsv 登錄的詞，也不含參選者自訂的計畫名稱	-	模型判讀	未經獨立複評
-q.education.higher.financial-aid.student-aid-no-presupposition	q.education.higher.financial-aid.student-aid	no-presupposition	通過	題幹只陳述要表態的政策，沒有把有爭議的事實寫成前提；現況只寫在說明欄	-	模型判讀	未經獨立複評
-q.education.higher.financial-aid.student-aid-plain-language	q.education.higher.financial-aid.student-aid	plain-language	通過	題幹用到的專有名詞在說明欄解釋：就學補助指政府發給學生的獎學金、助學金與就學費用補助，包括依身分、成績、表現或家庭經濟狀況發給的項目。	-	模型判讀	未經獨立複評
-q.education.higher.financial-aid.student-aid-single-proposition	q.education.higher.financial-aid.student-aid	single-proposition	通過	題幹只問「擴大原住民學生的就學補助」這一個政策方向	-	模型判讀	未經獨立複評
-q.education.higher.financial-aid.student-aid-uniform-terms	q.education.higher.financial-aid.student-aid	uniform-terms	通過	題幹與說明的對象用詞對應詞表的「就學補助」；依家庭經濟狀況發給的「弱勢助學」在說明中列為就學補助的一部分，兩者都是配題主張對象欄中屬於本面向的名稱	-	模型判讀	未經獨立複評
 q.education.higher.overseas-answerable	q.education.higher.overseas	answerable	通過	題幹以「應」詢問是否採行一個政策方向，支持者可選同意、反對者可選不同意，題幹與說明都沒有暗示哪一方正確	-	模型判讀	未經獨立複評
 q.education.higher.overseas-no-evaluative-words	q.education.higher.overseas	no-evaluative-words	通過	題幹與說明沒有褒貶、情緒或誇飾用語，已比對評價詞清單（大力、積極、有效、合理、荒謬、偉大、徹底、全力、務實、堅定、堅持、持續、亂象、失敗、美好、驚人、超低、神山、最好、最差）	-	模型判讀	未經獨立複評
 q.education.higher.overseas-no-identity	q.education.higher.overseas	no-identity	通過	題幹與說明不含 2022 平地原住民縣市議員選舉參選者的姓名、族名、黨名與 aliases.tsv 登錄的詞，也不含參選者自訂的計畫名稱	-	模型判讀	未經獨立複評

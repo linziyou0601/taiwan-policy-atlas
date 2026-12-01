@@ -35,7 +35,7 @@ national-10-014-m1	national-10-014	labor.employment.promotion	-	-	-	1	原文的�
 national-10-015-m1	national-10-015	culture.ethnic.indigenous-culture	q.culture.ethnic.indigenous-culture	1	強烈支持	1	原文提出設置原住民族文創園區，是說明欄列出的做法	設置原住民族文創園區	模型判讀	未經獨立複評
 national-10-016-m1	national-10-016	international.diplomacy.people	q.international.diplomacy.people.indigenous	1	強烈支持	0.5	原文提出打造南島國際交流文化廊道，是與南島民族交流的具體做法	打造南島國際交流文化廊道	模型判讀	未經獨立複評
 national-10-016-m2	national-10-016	culture.ethnic.indigenous-culture	q.culture.ethnic.indigenous-culture	1	強烈支持	0.5	原文提出打造南島國際交流文化廊道，是說明欄列出的國際交流	打造南島國際交流文化廊道	模型判讀	未經獨立複評
-national-10-017-m1	national-10-017	education.higher.financial-aid	q.education.higher.financial-aid.indigenous	1	強烈支持	1	原文提出原住民大專生學費全免，是提高學雜費減免的具體做法	原住民大專生學費全免	模型判讀	未經獨立複評
+national-10-017-m1	national-10-017	education.financial-aid	q.education.financial-aid.indigenous	2	強烈支持	1	原文提出原住民大專生學費全免，是提高學雜費減免的具體做法	原住民大專生學費全免	模型判讀	未經獨立複評
 national-10-018-m1	national-10-018	labor.employment.promotion	q.labor.employment.promotion.indigenous	1	強烈支持	1	原文提出學校與委辦單位釋出實習及工讀機會，是說明欄列出的做法	學校、政府委託辦理原民事務事業單位及NGO，釋出實習及工讀機會	模型判讀	未經獨立複評
 national-10-019-m1	national-10-019	education.teachers.indigenous	q.education.teachers.indigenous	1	支持	0.25	原文提出提高族語教師的鐘點費，方向是增加原住民族師資的投入，但只涵蓋待遇，判為支持	提高國小族語教師鐘點費	模型判讀	未經獨立複評
 national-10-019-m2	national-10-019	culture.language.indigenous-revitalization	q.culture.language.indigenous-revitalization	1	強烈支持	0.5	原文提出提高族語教師鐘點費，是說明欄列出的待遇	提高國小族語教師鐘點費	模型判讀	未經獨立複評

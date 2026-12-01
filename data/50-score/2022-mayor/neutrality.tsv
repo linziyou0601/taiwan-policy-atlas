@@ -335,6 +335,13 @@ q.education.experimental-no-presupposition	q.education.experimental	no-presuppos
 q.education.experimental-plain-language	q.education.experimental	plain-language	通過	題幹用到的專有名詞在說明欄解釋：實驗教育指不在一般學校上課、由家長或團體依自己的規劃實施的教育，例如在家自學的個人實驗教育。2022 年選舉時，《高級中等以下教育階段非學校型態實驗教育實施條例》規定，個人實驗教育由學生的法定代理人向直轄市或縣市主管機關申請。	-	模型判讀	未經獨立複評
 q.education.experimental-single-proposition	q.education.experimental	single-proposition	通過	題幹只問放寬「實驗教育」的申請限制這一個政策方向	-	模型判讀	未經獨立複評
 q.education.experimental-uniform-terms	q.education.experimental	uniform-terms	通過	對象用詞對應詞表的「實驗教育」，與配題主張的對象欄使用同一個詞	-	模型判讀	未經獨立複評
+q.education.financial-aid-answerable	q.education.financial-aid	answerable	通過	題幹是中央政府施行的選擇性減免，主張全面免學雜費的人可選不同意，主張只照顧弱勢的人可選同意，說明並列兩種主張，沒有暗示哪一方正確	教育部〈大專校院弱勢學生助學計畫〉（家庭年所得 70 萬元以下）；教育部十二年國民基本教育高中免學費方案（2014 年 8 月至 2024 年 1 月，家庭年所得 148 萬元以下的高中學生免學費）	模型判讀	未經獨立複評
+q.education.financial-aid-no-evaluative-words	q.education.financial-aid	no-evaluative-words	通過	題幹與說明沒有褒貶、情緒或誇飾用語，已比對評價詞清單（大力、積極、有效、合理、荒謬、偉大、徹底、全力、務實、堅定、堅持、持續、亂象、失敗、美好、驚人、超低、神山、最好、最差）	-	模型判讀	未經獨立複評
+q.education.financial-aid-no-identity	q.education.financial-aid	no-identity	通過	題幹與說明不含候選人姓名、黨名、aliases.tsv 登錄的口號，也不含候選人自訂的計畫名稱	-	模型判讀	未經獨立複評
+q.education.financial-aid-no-presupposition	q.education.financial-aid	no-presupposition	通過	題幹只陳述要表態的政策，沒有把有爭議的事實寫成前提	-	模型判讀	未經獨立複評
+q.education.financial-aid-plain-language	q.education.financial-aid	plain-language	通過	說明解釋學雜費與選擇性減免的意思	-	模型判讀	未經獨立複評
+q.education.financial-aid-single-proposition	q.education.financial-aid	single-proposition	通過	題目只問學雜費減免要不要限於經濟弱勢的學生	-	模型判讀	未經獨立複評
+q.education.financial-aid-uniform-terms	q.education.financial-aid	uniform-terms	通過	對象使用詞表的「學雜費」	-	模型判讀	未經獨立複評
 q.education.food-agri-answerable	q.education.food-agri	answerable	通過	題幹以「應」詢問是否採行一個政策方向，支持者可選同意、反對者可選不同意，題幹與說明都沒有暗示哪一方正確	-	模型判讀	未經獨立複評
 q.education.food-agri-no-evaluative-words	q.education.food-agri	no-evaluative-words	通過	題幹與說明沒有褒貶、情緒或誇飾用語，已比對評價詞清單（大力、積極、有效、合理、荒謬、偉大、徹底、全力、務實、堅定、堅持、持續、亂象、失敗、美好、驚人、超低、神山、最好、最差）	-	模型判讀	未經獨立複評
 q.education.food-agri-no-identity	q.education.food-agri	no-identity	通過	題幹與說明不含候選人姓名、黨名、aliases.tsv 登錄的詞與口號，也不含候選人自訂的計畫名稱	-	模型判讀	未經獨立複評
@@ -349,13 +356,6 @@ q.education.higher.campuses-no-presupposition	q.education.higher.campuses	no-pre
 q.education.higher.campuses-plain-language	q.education.higher.campuses	plain-language	通過	題幹用到的專有名詞在說明欄解釋：增設指國立大學在原有校地以外設立新的校區，或新設學院，例如在大學較少的縣市設立分校區。	-	模型判讀	未經獨立複評
 q.education.higher.campuses-single-proposition	q.education.higher.campuses	single-proposition	通過	題幹只問增設國立大學的校區與學院這一個方向，校區與學院都是大學增加的教學單位	-	模型判讀	未經獨立複評
 q.education.higher.campuses-uniform-terms	q.education.higher.campuses	uniform-terms	通過	對象用詞對應詞表的「大學校區與學院」，與配題主張的對象欄使用同一個詞	-	模型判讀	未經獨立複評
-q.education.higher.financial-aid-answerable	q.education.higher.financial-aid	answerable	通過	題幹是中央政府施行的選擇性減免，主張全面免學雜費的人可選不同意，主張只照顧弱勢的人可選同意，說明並列兩種主張，沒有暗示哪一方正確	教育部〈大專校院弱勢學生助學計畫〉（家庭年所得 70 萬元以下）；教育部十二年國民基本教育高中免學費方案（2014 年 8 月至 2024 年 1 月，家庭年所得 148 萬元以下的高中學生免學費）	模型判讀	未經獨立複評
-q.education.higher.financial-aid-no-evaluative-words	q.education.higher.financial-aid	no-evaluative-words	通過	題幹與說明沒有褒貶、情緒或誇飾用語，已比對評價詞清單（大力、積極、有效、合理、荒謬、偉大、徹底、全力、務實、堅定、堅持、持續、亂象、失敗、美好、驚人、超低、神山、最好、最差）	-	模型判讀	未經獨立複評
-q.education.higher.financial-aid-no-identity	q.education.higher.financial-aid	no-identity	通過	題幹與說明不含候選人姓名、黨名、aliases.tsv 登錄的口號，也不含候選人自訂的計畫名稱	-	模型判讀	未經獨立複評
-q.education.higher.financial-aid-no-presupposition	q.education.higher.financial-aid	no-presupposition	通過	題幹只陳述要表態的政策，沒有把有爭議的事實寫成前提	-	模型判讀	未經獨立複評
-q.education.higher.financial-aid-plain-language	q.education.higher.financial-aid	plain-language	通過	說明解釋學雜費與選擇性減免的意思	-	模型判讀	未經獨立複評
-q.education.higher.financial-aid-single-proposition	q.education.higher.financial-aid	single-proposition	通過	題目只問學雜費減免要不要限於經濟弱勢的學生	-	模型判讀	未經獨立複評
-q.education.higher.financial-aid-uniform-terms	q.education.higher.financial-aid	uniform-terms	通過	對象使用詞表的「學雜費」	-	模型判讀	未經獨立複評
 q.education.higher.overseas-answerable	q.education.higher.overseas	answerable	通過	題幹以「應」詢問是否採行一個政策方向，支持者可選同意、反對者可選不同意，題幹與說明都沒有暗示哪一方正確	-	模型判讀	未經獨立複評
 q.education.higher.overseas-no-evaluative-words	q.education.higher.overseas	no-evaluative-words	通過	題幹與說明沒有褒貶、情緒或誇飾用語，已比對評價詞清單（大力、積極、有效、合理、荒謬、偉大、徹底、全力、務實、堅定、堅持、持續、亂象、失敗、美好、驚人、超低、神山、最好、最差）	-	模型判讀	未經獨立複評
 q.education.higher.overseas-no-identity	q.education.higher.overseas	no-identity	通過	題幹與說明不含候選人姓名、黨名、aliases.tsv 登錄的口號，也不含候選人自訂的計畫名稱	-	模型判讀	未經獨立複評

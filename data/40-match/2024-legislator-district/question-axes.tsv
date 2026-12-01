@@ -82,9 +82,9 @@ q.economy.tax.reform-liberal-economy	q.economy.tax.reform	liberal-economy	1	0.5	
 q.economy.tax.reform.low-income-liberal-economy	q.economy.tax.reform.low-income	liberal-economy	1	0.5	同意表示減少政府對受薪者的課稅，往市場導向一極，權重較低是因為只涉及特定所得級距的稅負	模型判讀	未經獨立複評
 q.economy.tax.wage-credit-liberal-economy	q.economy.tax.wage-credit	liberal-economy	-1	0.5	同意表示以租稅工具引導企業薪資決策，往政府介入一極	模型判讀	未經獨立複評
 q.education.experimental-liberal-economy	q.education.experimental	liberal-economy	1	0.5	同意表示放寬政府對教育方式的管制，讓家長自行選擇，往市場導向一極，權重較低是因為題目涉及教育選擇而不是市場	模型判讀	未經獨立複評
+q.education.financial-aid-fiscal-restraint	q.education.financial-aid	fiscal-restraint	1	0.5	同意表示比全面免除少花政府經費，往財政緊縮一極，權重較低是因為題目的重心在給付對象而不是支出規模	模型判讀	未經獨立複評
+q.education.financial-aid-welfare	q.education.financial-aid	welfare	-1	0.5	同意表示以選擇式的減免取代普及的免學費，往縮減一極，權重較低是因為仍保留對弱勢學生的給付	模型判讀	未經獨立複評
 q.education.higher.campuses-fiscal-restraint	q.education.higher.campuses	fiscal-restraint	-1	0.5	同意表示增加政府支出，往擴張支出一極	模型判讀	未經獨立複評
-q.education.higher.financial-aid-fiscal-restraint	q.education.higher.financial-aid	fiscal-restraint	1	0.5	同意表示比全面免除少花政府經費，往財政緊縮一極，權重較低是因為題目的重心在給付對象而不是支出規模	模型判讀	未經獨立複評
-q.education.higher.financial-aid-welfare	q.education.higher.financial-aid	welfare	-1	0.5	同意表示以選擇式的減免取代普及的免學費，往縮減一極，權重較低是因為仍保留對弱勢學生的給付	模型判讀	未經獨立複評
 q.education.higher.international-restrictive-migration	q.education.higher.international	restrictive-migration	-1	0.5	同意表示招收更多外國學生，往開放一極，權重較低是因為題目的重心在教育	模型判讀	未經獨立複評
 q.education.higher.overseas-fiscal-restraint	q.education.higher.overseas	fiscal-restraint	-1	0.5	同意表示增加政府支出，往擴張支出一極	模型判讀	未經獨立複評
 q.education.higher.private-tuition-fiscal-restraint	q.education.higher.private-tuition	fiscal-restraint	-1	0.5	同意表示增加政府支出，往擴張支出一極	模型判讀	未經獨立複評

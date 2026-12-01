@@ -153,13 +153,13 @@ q.education.digital-skills-no-presupposition	q.education.digital-skills	no-presu
 q.education.digital-skills-plain-language	q.education.digital-skills	plain-language	通過	題幹用到的專有名詞在說明欄解釋：人工智慧教育指教導人工智慧的原理與應用，各年齡層包括在學學生與離開學校的成人。	-	模型判讀	未經獨立複評
 q.education.digital-skills-single-proposition	q.education.digital-skills	single-proposition	通過	題幹只問「人工智慧教育」這一個政策方向	-	模型判讀	未經獨立複評
 q.education.digital-skills-uniform-terms	q.education.digital-skills	uniform-terms	通過	對象用詞對應詞表的「人工智慧教育」，與配題主張的對象欄使用同一個詞	-	模型判讀	未經獨立複評
-q.education.higher.financial-aid.student-aid-answerable	q.education.higher.financial-aid.student-aid	answerable	通過	題幹以「應」詢問是否採行一個政策方向，支持者可選同意、反對者可選不同意，題幹與說明都沒有暗示哪一方正確	-	模型判讀	未經獨立複評
-q.education.higher.financial-aid.student-aid-no-evaluative-words	q.education.higher.financial-aid.student-aid	no-evaluative-words	通過	題幹與說明沒有褒貶、情緒或誇飾用語，已比對評價詞清單（大力、積極、有效、合理、荒謬、偉大、徹底、全力、務實、堅定、堅持、持續、亂象、失敗、美好、驚人、超低、神山、最好、最差）	-	模型判讀	未經獨立複評
-q.education.higher.financial-aid.student-aid-no-identity	q.education.higher.financial-aid.student-aid	no-identity	通過	題幹與說明不含 2026 山地原住民議員選舉參選者的姓名、族名、黨名與 aliases.tsv 登錄的詞，也不含參選者自訂的計畫名稱	-	模型判讀	未經獨立複評
-q.education.higher.financial-aid.student-aid-no-presupposition	q.education.higher.financial-aid.student-aid	no-presupposition	通過	題幹只陳述要表態的政策，沒有把有爭議的事實寫成前提；現況只寫在說明欄	-	模型判讀	未經獨立複評
-q.education.higher.financial-aid.student-aid-plain-language	q.education.higher.financial-aid.student-aid	plain-language	通過	題幹用到的專有名詞在說明欄解釋：就學補助指政府發給學生的獎學金、助學金與就學費用補助，包括依身分、成績、表現或家庭經濟狀況發給的項目。	-	模型判讀	未經獨立複評
-q.education.higher.financial-aid.student-aid-single-proposition	q.education.higher.financial-aid.student-aid	single-proposition	通過	題幹只問「擴大原住民學生的就學補助」這一個政策方向	-	模型判讀	未經獨立複評
-q.education.higher.financial-aid.student-aid-uniform-terms	q.education.higher.financial-aid.student-aid	uniform-terms	通過	題幹與說明的對象用詞對應詞表的「就學補助」；依家庭經濟狀況發給的「弱勢助學」在說明中列為就學補助的一部分，兩者都是配題主張對象欄中屬於本面向的名稱	-	模型判讀	未經獨立複評
+q.education.financial-aid.student-aid-answerable	q.education.financial-aid.student-aid	answerable	通過	題幹以「應」詢問是否採行一個政策方向，支持者可選同意、反對者可選不同意，題幹與說明都沒有暗示哪一方正確	-	模型判讀	未經獨立複評
+q.education.financial-aid.student-aid-no-evaluative-words	q.education.financial-aid.student-aid	no-evaluative-words	通過	題幹與說明沒有褒貶、情緒或誇飾用語，已比對評價詞清單（大力、積極、有效、合理、荒謬、偉大、徹底、全力、務實、堅定、堅持、持續、亂象、失敗、美好、驚人、超低、神山、最好、最差）	-	模型判讀	未經獨立複評
+q.education.financial-aid.student-aid-no-identity	q.education.financial-aid.student-aid	no-identity	通過	題幹與說明不含 2026 山地原住民議員選舉參選者的姓名、族名、黨名與 aliases.tsv 登錄的詞，也不含參選者自訂的計畫名稱	-	模型判讀	未經獨立複評
+q.education.financial-aid.student-aid-no-presupposition	q.education.financial-aid.student-aid	no-presupposition	通過	題幹只陳述要表態的政策，沒有把有爭議的事實寫成前提；現況只寫在說明欄	-	模型判讀	未經獨立複評
+q.education.financial-aid.student-aid-plain-language	q.education.financial-aid.student-aid	plain-language	通過	題幹用到的專有名詞在說明欄解釋：就學補助指政府發給學生的獎學金、助學金與就學費用補助，包括依身分、成績、表現或家庭經濟狀況發給的項目。	-	模型判讀	未經獨立複評
+q.education.financial-aid.student-aid-single-proposition	q.education.financial-aid.student-aid	single-proposition	通過	題幹只問「擴大原住民學生的就學補助」這一個政策方向	-	模型判讀	未經獨立複評
+q.education.financial-aid.student-aid-uniform-terms	q.education.financial-aid.student-aid	uniform-terms	通過	題幹與說明的對象用詞對應詞表的「就學補助」；依家庭經濟狀況發給的「弱勢助學」在說明中列為就學補助的一部分，兩者都是配題主張對象欄中屬於本面向的名稱	-	模型判讀	未經獨立複評
 q.education.higher.vocational-answerable	q.education.higher.vocational	answerable	通過	題幹以「應」詢問是否採行一個政策方向，支持者可選同意、反對者可選不同意，題幹與說明都沒有暗示哪一方正確	-	模型判讀	未經獨立複評
 q.education.higher.vocational-no-evaluative-words	q.education.higher.vocational	no-evaluative-words	通過	題幹與說明沒有褒貶、情緒或誇飾用語，已比對評價詞清單（大力、積極、有效、合理、荒謬、偉大、徹底、全力、務實、堅定、堅持、持續、亂象、失敗、美好、驚人、超低、神山、最好、最差）	-	模型判讀	未經獨立複評
 q.education.higher.vocational-no-identity	q.education.higher.vocational	no-identity	通過	題幹與說明不含 2026 山地原住民議員選舉參選者的姓名、族名、黨名與 aliases.tsv 登錄的詞，也不含參選者自訂的計畫名稱	-	模型判讀	未經獨立複評

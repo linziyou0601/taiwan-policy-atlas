@@ -17,8 +17,8 @@ q.economy.industry.sme-fiscal-restraint	q.economy.industry.sme	fiscal-restraint	
 q.economy.industry.sme-liberal-economy	q.economy.industry.sme	liberal-economy	-1	0.5	同意表示由政府以政策或管制介入市場，往政府介入一極，權重較低是因為題目重心在特定領域的做法	模型判讀	未經獨立複評
 q.economy.industry.startups-liberal-economy	q.economy.industry.startups	liberal-economy	-1	0.5	同意表示由政府以政策或管制介入市場，往政府介入一極，權重較低是因為題目重心在特定領域的做法	模型判讀	未經獨立複評
 q.economy.public-enterprise.business-liberal-economy	q.economy.public-enterprise.business	liberal-economy	-1	0.5	同意表示擴大政府經營事業在市場中的角色，往政府介入一極，權重較低是因為題目只涉及個別公營事業的經營規模	模型判讀	未經獨立複評
-q.education.higher.financial-aid.grants-fiscal-restraint	q.education.higher.financial-aid.grants	fiscal-restraint	-1	0.5	同意表示增加政府支出，往擴張支出一極，權重較低是因為支出只是達成題目的手段	模型判讀	未經獨立複評
-q.education.higher.financial-aid.grants-welfare	q.education.higher.financial-aid.grants	welfare	1	0.5	同意表示擴大對學生的給付，往擴大福利一極，權重較低是因為只涉及在學學生	模型判讀	未經獨立複評
+q.education.financial-aid.grants-fiscal-restraint	q.education.financial-aid.grants	fiscal-restraint	-1	0.5	同意表示增加政府支出，往擴張支出一極，權重較低是因為支出只是達成題目的手段	模型判讀	未經獨立複評
+q.education.financial-aid.grants-welfare	q.education.financial-aid.grants	welfare	1	0.5	同意表示擴大對學生的給付，往擴大福利一極，權重較低是因為只涉及在學學生	模型判讀	未經獨立複評
 q.education.higher.spending.rural-fiscal-restraint	q.education.higher.spending.rural	fiscal-restraint	-1	0.5	同意表示增加政府支出，往擴張支出一極，權重較低是因為支出只是達成題目的手段	模型判讀	未經獨立複評
 q.education.higher.spending.rural-welfare	q.education.higher.spending.rural	welfare	1	0.5	同意表示以公共資源照顧資源不足地區的學生，往擴大福利一極，權重較低是因為題目是教育經費的分配而不是社會福利	模型判讀	未經獨立複評
 q.education.school.facilities-fiscal-restraint	q.education.school.facilities	fiscal-restraint	-1	0.5	同意表示增加政府支出，往擴張支出一極，權重較低是因為支出只是達成題目的手段	模型判讀	未經獨立複評

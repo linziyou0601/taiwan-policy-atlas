@@ -14,7 +14,7 @@ q.culture.sports.athletes	culture.sports.athletes	-	政府應增加培育競技�
 q.economy.industry.cooperatives	economy.industry.cooperatives	-	政府應扶植合作社經濟。	合作社是由成員共同出資、共同經營並分享盈餘的組織，合作社經濟指以合作社為組織形式的經濟活動。	-	1	全部	1
 q.economy.industry.startups	economy.industry.startups	-	政府應以政策扶植新創企業。	新創企業指成立不久、以新技術或新模式經營的公司，扶植包括補助、改善天使投資環境、放寬募資規定與設立新創基地。天使投資指個人投資剛起步的公司。	-	1	全部	1
 q.economy.industry.startups.funding	economy.industry.startups	q.economy.industry.startups	政府應增加對創業者的貸款與補助。	創業貸款指政府提供或補貼利息、給創業者的貸款，例如青年創業貸款；補助指政府發給創業者的現金補助。增加包括提高貸款額度與補助金額、降低貸款利率，以及放寬申請資格。	中立、同意、非常同意	0.5	全部	1
-q.education.higher.financial-aid.grants	education.higher.financial-aid	-	政府應擴大學生的就學補助。	就學補助指政府發給學生的獎學金、助學金、教育津貼與就學費用補助，包括依身分、成績、表現或家庭經濟狀況發給的項目，例如經濟弱勢、新住民子女與偏鄉學生的補助。擴大包括提高金額與增加名額。	-	1	全部	1
+q.education.financial-aid.grants	education.financial-aid	-	政府應擴大學生的就學補助。	就學補助指政府發給學生的獎學金、助學金、教育津貼與就學費用補助，包括依身分、成績、表現或家庭經濟狀況發給的項目，例如經濟弱勢、新住民子女與偏鄉學生的補助。擴大包括提高金額與增加名額。	-	1	全部	2
 q.education.lifelong	education.lifelong	-	政府應增加終身學習的公共資源。	終身學習指離開學校後繼續學習。公共資源包括社區的免費課程與講座、公共圖書館、終身學習機構，以及提供親職與家庭課程的家庭教育。	-	1	全部	1
 q.education.school.after-school	education.school.after-school	-	政府應增加國中小學生課後照顧的服務。	課後照顧指國中小學生放學後由學校、社區或民間團體提供的照顧與課業輔導。	-	1	全部	1
 q.education.school.facilities	education.school.facilities	-	政府應增加新建與改善校舍設施的經費。	校舍設施指校舍、操場、廁所與教學設備等學校設施，新建包括增設學校與擴建校舍。子題只在你對母題沒有表示不同意時出現。	-	1	全部	1

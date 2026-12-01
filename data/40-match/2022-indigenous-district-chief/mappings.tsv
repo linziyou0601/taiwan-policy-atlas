@@ -11,7 +11,7 @@
 64-000-360-1-009-m1	64-000-360-1-009	health.emergency	-	-	-	1	原文設立野外救護小組，題目問普及 AED 與急救訓練，方向與原文無關，只計入議題分布	-	模型判讀	未經獨立複評
 64-000-360-1-010-m1	64-000-360-1-010	regional.agriculture.production	q.regional.agriculture.production	1	強烈支持	1	原文提出增加農業生產設施的補助與建設的具體做法	完成農業灌溉用水，解決農民多年缺水的困境	模型判讀	未經獨立複評
 64-000-360-1-011-m1	64-000-360-1-011	governance.indigenous-land.reserve-rights	q.governance.indigenous-land.reserve-rights	1	強烈支持	1	原文提出推動保留地的發放作業，是加強保障保留地權利的具體做法	保留地之發放作業	模型判讀	未經獨立複評
-64-000-360-1-012-m1	64-000-360-1-012	education.higher.financial-aid	q.education.higher.financial-aid.grants	1	支持	0.5	原文爭取優秀人員的鼓勵獎金，是事後獎勵，方向與擴大就學補助相同但只涵蓋部分，判支持	爭取教育、體育、才藝優秀人員之鼓勵獎金補助	模型判讀	未經獨立複評
+64-000-360-1-012-m1	64-000-360-1-012	education.financial-aid	q.education.financial-aid.grants	2	支持	0.5	原文爭取優秀人員的鼓勵獎金，是事後獎勵，方向與擴大就學補助相同但只涵蓋部分，判支持	爭取教育、體育、才藝優秀人員之鼓勵獎金補助	模型判讀	未經獨立複評
 64-000-360-1-012-m2	64-000-360-1-012	culture.sports.athletes	q.culture.sports.athletes	1	支持	0.5	原文爭取優秀體育人員的獎勵金，方向與增加培育競技運動人才的資源相同，但做法是事後獎勵而不是培訓，判為支持	爭取教育、體育、才藝優秀人員之鼓勵獎金補助	模型判讀	未經獨立複評
 64-000-360-2-001-m1	64-000-360-2-001	regional.tourism	q.regional.tourism	1	強烈支持	1	原文提出持續開發溫泉，是振興觀光產業的具體做法	溫泉持續開發	模型判讀	未經獨立複評
 64-000-360-2-002-m1	64-000-360-2-002	economy.public-enterprise	q.economy.public-enterprise.business	1	支持	1	原文與市府協商爭取區公所經營溫泉的權益，方向與擴大公營事業的經營業務相同，但沒有寫出經營的做法，判為支持	與市府協商爭取本區經營權益	模型判讀	未經獨立複評
@@ -107,7 +107,7 @@
 64-000-370-3-010-m1	64-000-370-3-010	culture.sports.athletes	q.culture.sports.athletes	1	支持	1	原文增加體育優異者的獎勵金，方向與增加培育競技運動人才的資源相同，但做法是事後獎勵而不是培訓，判為支持	體育優異者，增加獎勵金	模型判讀	未經獨立複評
 64-000-370-3-011-m1	64-000-370-3-011	economy.industry.startups	q.economy.industry.startups	1	支持	1	原文以產官學合作建構創業知識，方向與扶植新創企業相同，但沒有寫出補助或基地等做法，判為支持	青年創業、產官學合作建構創業、創新產業知識	模型判讀	未經獨立複評
 64-000-370-3-012-m1	64-000-370-3-012	culture.civic-groups	q.culture.civic-groups	1	強烈支持	1	原文提出提高教會、協會與慶典活動的補助經費，是增加對民間團體活動補助的具體做法	提高補助教會、協會、廟會慶典活動經費	模型判讀	未經獨立複評
-64-000-370-3-013-m1	64-000-370-3-013	education.higher.financial-aid	q.education.higher.financial-aid.grants	1	強烈支持	1	原文提出讓平地籍子弟比照原住民子弟領取教育補助費，是擴大就學補助對象的具體做法	公平善待區內平地鄉親就業子弟比照原住民子弟有教育補助費	模型判讀	未經獨立複評
+64-000-370-3-013-m1	64-000-370-3-013	education.financial-aid	q.education.financial-aid.grants	2	強烈支持	1	原文提出讓平地籍子弟比照原住民子弟領取教育補助費，是擴大就學補助對象的具體做法	公平善待區內平地鄉親就業子弟比照原住民子弟有教育補助費	模型判讀	未經獨立複評
 64-000-370-3-014-m1	64-000-370-3-014	governance.indigenous-land.reserve-rights	q.governance.indigenous-land.reserve-rights	1	強烈支持	1	原文提出把祖產地以增劃編還給原住民，是加強保障保留地權利的具體做法	土地增劃編案排除公所承辦刁民心態，該還給原住民祖產地，就得還給原住民	模型判讀	未經獨立複評
 64-000-370-3-015-m1	64-000-370-3-015	defense.personnel.pay	-	-	-	1	原文只寫關心軍人子弟的升遷與權益，沒有寫出提高薪資待遇的方向，題目問的方向與原文無關，只計入議題分布	-	模型判讀	未經獨立複評
 64-000-370-3-016-m1	64-000-370-3-016	labor.employment.promotion	q.labor.employment.promotion.local-hiring	1	支持	1	原文要求得標廠商優先僱用在地挖土機工作者，方向與要求企業優先僱用在地居民相同，但對象限於工程廠商與特定工種，判為支持	有挖土機工作者，要求得標廠商優先雇用	模型判讀	未經獨立複評
@@ -123,7 +123,7 @@
 64-000-370-4-009-m1	64-000-370-4-009	culture.heritage	q.culture.heritage	1	支持	1	原文編纂區誌，以文獻記錄保存地方歷史，方向與增加文化資產保存的投入相同，但做法不是古蹟與文物的保存，判為支持	編纂「桃源區誌」	模型判讀	未經獨立複評
 64-000-370-4-010-m1	64-000-370-4-010	culture.heritage	q.culture.heritage	1	支持	1	原文記錄地方人物誌，以文獻記錄保存地方歷史，方向與增加文化資產保存的投入相同，但做法不是古蹟與文物的保存，判為支持	紀錄桃源人物誌	模型判讀	未經獨立複評
 64-000-370-4-011-m1	64-000-370-4-011	culture.ethnic.indigenous-culture	q.culture.ethnic.indigenous-culture	1	強烈支持	1	原文提出增加原住民族文化保存與推廣的投入的具體做法	典藏與原住民有關出版新書	模型判讀	未經獨立複評
-64-000-370-4-012-m1	64-000-370-4-012	education.higher.financial-aid	q.education.higher.financial-aid.grants	1	支持	1	原文只寫重視教育獎勵措施，方向與擴大學生的就學補助相同，但沒有寫出做法，判為支持	重視教育獎勵措施，培育莘莘學子	模型判讀	未經獨立複評
+64-000-370-4-012-m1	64-000-370-4-012	education.financial-aid	q.education.financial-aid.grants	2	支持	1	原文只寫重視教育獎勵措施，方向與擴大學生的就學補助相同，但沒有寫出做法，判為支持	重視教育獎勵措施，培育莘莘學子	模型判讀	未經獨立複評
 64-000-370-4-013-m1	64-000-370-4-013	welfare.assistance.support	q.welfare.assistance.support	1	支持	1	原文尋求慈善團體關懷弱勢家庭，方向與擴大對弱勢者的協助相同，但做法是民間資源而不是政府救助，判為支持	尋求慈善團體關懷弱勢家庭	模型判讀	未經獨立複評
 64-000-370-4-014-m1	64-000-370-4-014	long-term-care.community.cultural-health-stations	q.long-term-care.community.cultural-health-stations	1	強烈支持	1	原文提出加強各里文健站的服務功能，是擴大文化健康站服務的具體做法	加強各里文健站服務功能	模型判讀	未經獨立複評
 64-000-370-4-015-m1	64-000-370-4-015	welfare.assistance.support	q.welfare.assistance.support.microinsurance	1	強烈支持	0.5	原文提出為區民辦理意外險團保，是擴大補助微型保險的具體做法	推動桃源區民眾意外險團保	模型判讀	未經獨立複評

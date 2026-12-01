@@ -14,7 +14,7 @@ q.economy.industry.digital	economy.industry.digital	-	政府應以政策推動�
 q.economy.industry.sme	economy.industry.sme	-	政府應以資金、技術與人才協助中小企業轉型升級。	中小企業指資本額或員工人數在一定規模以下的企業，轉型升級指改進產品、技術與經營方式。	-	1	全部	1
 q.economy.industry.startups	economy.industry.startups	-	政府應以政策扶植新創企業。	新創企業指成立不久、以新技術或新模式經營的公司，扶植包括補助、改善天使投資環境、放寬募資規定與設立新創基地。天使投資指個人投資剛起步的公司。	-	1	全部	1
 q.economy.public-enterprise.business	economy.public-enterprise	-	公營事業應擴大經營的業務與產品。	公營事業指政府經營或持股超過一半的事業，例如地方政府經營的酒廠。擴大經營包括開發新產品、拓展市場、多角化經營與設立子公司。	-	1	全部	1
-q.education.higher.financial-aid.grants	education.higher.financial-aid	-	政府應擴大學生的就學補助。	就學補助指政府發給學生的獎學金、助學金、教育津貼與就學費用補助，包括依身分、成績、表現或家庭經濟狀況發給的項目，例如經濟弱勢、新住民子女與偏鄉學生的補助。擴大包括提高金額與增加名額。	-	1	全部	1
+q.education.financial-aid.grants	education.financial-aid	-	政府應擴大學生的就學補助。	就學補助指政府發給學生的獎學金、助學金、教育津貼與就學費用補助，包括依身分、成績、表現或家庭經濟狀況發給的項目，例如經濟弱勢、新住民子女與偏鄉學生的補助。擴大包括提高金額與增加名額。	-	1	全部	2
 q.education.higher.spending.rural	education.higher.spending	-	政府應增加偏遠地區學校的教育經費，縮小城鄉的教育差距。	偏遠地區學校指位於交通不便、人口較少地區的學校，也稱偏鄉學校，常面臨師資、設備與學習資源不足的問題。增加的教育經費用於這些學校的設備、師資與學習資源。	-	1	全部	1
 q.education.school.facilities	education.school.facilities	-	政府應增加新建與改善校舍設施的經費。	校舍設施指校舍、操場、廁所與教學設備等學校設施，新建包括增設學校與擴建校舍。子題只在你對母題沒有表示不同意時出現。	-	1	全部	1
 q.education.school.lunch	education.school.lunch	-	政府應增加學校午餐的經費，提升午餐品質。	學校午餐指學校供應學生的午餐，增加經費包括減免家長負擔的餐費與提高食材的經費。2022 年選舉時，學校午餐的營養基準與供應組織規定在《學校衛生法》。	-	1	全部	1

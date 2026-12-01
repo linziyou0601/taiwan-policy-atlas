@@ -26,8 +26,8 @@
 64-000-370-1-008-m1	64-000-370-1-008	welfare.assistance.safety-net	q.welfare.assistance.safety-net	1	強烈支持	1	原文提出發揮專責社工功能並媒合公私資源照顧弱勢與急難家庭，是擴大社會安全網的服務量能的具體做法	強化長者、弱勢、婦幼及急難家庭照顧，發揮專責社工功能，媒合公私資源	模型判讀	未經獨立複評
 64-000-370-1-009-m1	64-000-370-1-009	welfare.assistance.support	q.welfare.assistance.support.microinsurance	1	支持	0.5	原文持續完善族人的意外保障，方向與擴大補助原住民的微型保險相同，但沒有寫出擴大的做法，判為支持	持續完善族人意外保障	模型判讀	未經獨立複評
 64-000-370-1-009-m2	64-000-370-1-009	welfare.assistance.support	q.welfare.assistance.support	1	支持	0.5	原文的做法屬於子題「政府應擴大補助原住民的微型保險。」，方向與母題相同	持續完善族人意外保障	模型判讀	未經獨立複評
-64-000-370-1-010-m1	64-000-370-1-010	education.higher.financial-aid	q.education.higher.financial-aid.grants	1	強烈支持	1	原文提出提高學生的升學獎勵，是提高就學補助金額的具體做法	提高學生升學獎勵	模型判讀	未經獨立複評
-64-000-370-1-011-m1	64-000-370-1-011	education.higher.financial-aid	q.education.higher.financial-aid.grants	1	支持	1	原文新增碩士與博士完成學位的獎勵，方向與擴大學生的就學補助相同，但是完成學位後的事後獎勵，判為支持	新增碩士、博士完成學位獎勵	模型判讀	未經獨立複評
+64-000-370-1-010-m1	64-000-370-1-010	education.financial-aid	q.education.financial-aid.grants	2	強烈支持	1	原文提出提高學生的升學獎勵，是提高就學補助金額的具體做法	提高學生升學獎勵	模型判讀	未經獨立複評
+64-000-370-1-011-m1	64-000-370-1-011	education.financial-aid	q.education.financial-aid.grants	2	支持	1	原文新增碩士與博士完成學位的獎勵，方向與擴大學生的就學補助相同，但是完成學位後的事後獎勵，判為支持	新增碩士、博士完成學位獎勵	模型判讀	未經獨立複評
 64-000-370-1-012-m1	64-000-370-1-012	culture.sports.athletes	q.culture.sports.athletes	1	支持	1	原文提高優秀體育人才的獎勵，方向與增加培育競技運動人才的資源相同，但做法是事後獎勵而不是培訓，判為支持	提高優秀體育人才獎勵	模型判讀	未經獨立複評
 64-000-370-1-013-m1	64-000-370-1-013	culture.sports.athletes	q.culture.sports.athletes	1	強烈支持	1	原文提出支持選手參與全國及國際賽事，是說明欄參賽補助的具體做法	支持選手參與全國及國際賽事	模型判讀	未經獨立複評
 64-000-370-1-014-m1	64-000-370-1-014	culture.sports.athletes	q.culture.sports.athletes	1	強烈支持	1	原文明確提出擴大培育體育人才，是本題的命題	擴大培育具潛力的桃源體育人才	模型判讀	未經獨立複評
@@ -208,7 +208,7 @@
 65-000-290-2-046-m1	65-000-290-2-046	governance.open-government	q.governance.open-government	1	強烈支持	1	原文提出每年召開里民大會聽取民意並追蹤決議，是擴大開放政府的具體做法	每年至少召開一次里民大會，公開聽取民意並追蹤決議	模型判讀	未經獨立複評
 65-000-290-2-047-m1	65-000-290-2-047	governance.application-procedures	q.governance.application-procedures	1	支持	1	原文建立志工服務隊協助便民接待，方向與便利民眾申辦相近，但沒有寫出簡化程序的做法，判為支持	建立公所志工服務隊，協助便民接待及基層服務	模型判讀	未經獨立複評
 65-000-290-3-001-m1	65-000-290-3-001	family.childcare.public-supply	q.family.childcare.public-supply	1	強烈反對	1	原文提出成立公共托育中心，是由政府增設公共托育的具體做法，與托育交給民間業者、改發補助的命題相反，判為強烈反對	推動成立烏來公共托育中心，減輕父母負擔	模型判讀	未經獨立複評
-65-000-290-3-002-m1	65-000-290-3-002	education.higher.financial-aid	q.education.higher.financial-aid.grants	1	支持	0.5	原文規劃教育助金獎勵優秀人才，方向與擴大學生的就學補助相同，但只寫規劃，判為支持	規劃青年文化體育教育助金，培育並獎勵在地優秀人才	模型判讀	未經獨立複評
+65-000-290-3-002-m1	65-000-290-3-002	education.financial-aid	q.education.financial-aid.grants	2	支持	0.5	原文規劃教育助金獎勵優秀人才，方向與擴大學生的就學補助相同，但只寫規劃，判為支持	規劃青年文化體育教育助金，培育並獎勵在地優秀人才	模型判讀	未經獨立複評
 65-000-290-3-002-m2	65-000-290-3-002	culture.sports.athletes	q.culture.sports.athletes	1	支持	0.5	原文規劃助金培育並獎勵優秀人才，方向與增加培育競技運動人才的資源相同，但只寫規劃，做法以獎勵為主，判為支持	規劃青年文化體育教育助金，培育並獎勵在地優秀人才	模型判讀	未經獨立複評
 65-000-290-3-003-m1	65-000-290-3-003	long-term-care.community.cultural-health-stations	q.long-term-care.community.cultural-health-stations	1	支持	0.5	原文結合文健站與教會、老人會提升設備安全與福利補助，方向與擴大文化健康站的服務相同，但沒有寫出具體做法，判為支持	結合文健站、各教會與老人會，提升設備安全與福利補助	模型判讀	未經獨立複評
 65-000-290-3-003-m2	65-000-290-3-003	welfare.senior	q.welfare.senior.benefits	1	支持	0.25	原文提升長者的福利補助，方向與擴大敬老補助相同，但沒有寫出金額或項目，判為支持	結合文健站、各教會與老人會，提升設備安全與福利補助	模型判讀	未經獨立複評

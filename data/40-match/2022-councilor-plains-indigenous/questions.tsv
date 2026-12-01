@@ -24,9 +24,9 @@ q.economy.industry.startups	economy.industry.startups	-	政府應以政策扶植
 q.economy.public-enterprise.business	economy.public-enterprise	-	公營事業應擴大經營的業務與產品。	公營事業指政府經營或持股超過一半的事業，例如地方政府經營的酒廠。擴大經營包括開發新產品、拓展市場、多角化經營與設立子公司。	-	1	全部	1
 q.education.bilingual	education.bilingual	-	政府應推動各級學校的雙語教育。	雙語教育指學校以中文與英文進行部分學科的教學，並營造使用英文的校園環境。	-	1	全部	1
 q.education.character	education.character	-	政府應加強學校的品德教育。	品德教育指培養學生誠實、尊重、負責等品格與道德的教學。	-	1	全部	1
+q.education.financial-aid	education.financial-aid	-	政府應只對經濟弱勢的學生減免學雜費。	學雜費指學生繳交的學費與雜費。只對經濟弱勢的學生減免指依家庭所得或身分決定是否減免，例如大專校院依家庭年所得補助弱勢學生的學雜費。相反的主張是全面免除，公私立各級學校都不向學生收取學雜費。	-	1	全部	2
+q.education.financial-aid.student-aid	education.financial-aid	-	政府應擴大原住民學生的就學補助。	就學補助指政府發給學生的獎學金、助學金與就學費用補助，包括依身分、成績、表現或家庭經濟狀況發給的項目。擴大包括提高金額與增加名額。	-	1	全部	2
 q.education.food-agri	education.food-agri	-	政府應擴大推動學校與社區的食農教育。	食農教育指認識食物從產地到餐桌的過程、農業生產與飲食文化的教育，例如農事體驗與使用在地食材的課程。	-	1	全部	1
-q.education.higher.financial-aid	education.higher.financial-aid	-	政府應只對經濟弱勢的學生減免學雜費。	學雜費指學生繳交的學費與雜費。只對經濟弱勢的學生減免指依家庭所得或身分決定是否減免，例如大專校院依家庭年所得補助弱勢學生的學雜費。相反的主張是全面免除，公私立各級學校都不向學生收取學雜費。	-	1	全部	1
-q.education.higher.financial-aid.student-aid	education.higher.financial-aid	-	政府應擴大原住民學生的就學補助。	就學補助指政府發給學生的獎學金、助學金與就學費用補助，包括依身分、成績、表現或家庭經濟狀況發給的項目。擴大包括提高金額與增加名額。	-	1	全部	1
 q.education.higher.overseas	education.higher.overseas	-	政府應增加學生海外學習的補助。	海外學習包括出國留學、交換學生與海外研習，補助包括獎學金與專門設立的基金。	-	1	全部	1
 q.education.higher.vocational	education.higher.vocational	-	政府應增加對技職教育的投入。	技職教育指培養專業技術與職業能力的教育，包括高職、科技大學與技術學院。	-	1	全部	1
 q.education.lifelong	education.lifelong	-	政府應增加終身學習的公共資源。	終身學習指離開學校後繼續學習。公共資源包括社區的免費課程與講座、公共圖書館、終身學習機構，以及提供親職與家庭課程的家庭教育。	-	1	全部	1

@@ -62,13 +62,13 @@ q.culture.sports.athletes.indigenous-no-presupposition	q.culture.sports.athletes
 q.culture.sports.athletes.indigenous-plain-language	q.culture.sports.athletes.indigenous	plain-language	通過	題幹用到的專有名詞在說明欄解釋：競技運動人才指競技選手與運動專業人才。培育包括訓練與參賽補助、從基層到國家代表隊的培訓體系，以及退役選手的就業協助。	-	模型判讀	未經獨立複評
 q.culture.sports.athletes.indigenous-single-proposition	q.culture.sports.athletes.indigenous	single-proposition	通過	題幹只問「增加培育原住民競技運動人才的投入」這一個政策方向	-	模型判讀	未經獨立複評
 q.culture.sports.athletes.indigenous-uniform-terms	q.culture.sports.athletes.indigenous	uniform-terms	通過	題幹與說明的對象用詞對應詞表的「競技運動人才」，與配題主張對象欄中屬於本面向的名稱相同	-	模型判讀	未經獨立複評
-q.education.higher.financial-aid.indigenous-answerable	q.education.higher.financial-aid.indigenous	answerable	通過	題幹以「應」詢問是否採行一個政策方向，支持者可選同意、反對者可選不同意，題幹與說明都沒有暗示哪一方正確	-	模型判讀	未經獨立複評
-q.education.higher.financial-aid.indigenous-no-evaluative-words	q.education.higher.financial-aid.indigenous	no-evaluative-words	通過	題幹與說明沒有褒貶、情緒或誇飾用語，已比對評價詞清單（大力、積極、有效、合理、荒謬、偉大、徹底、全力、務實、堅定、堅持、持續、亂象、失敗、美好、驚人、超低、神山、最好、最差）	-	模型判讀	未經獨立複評
-q.education.higher.financial-aid.indigenous-no-identity	q.education.higher.financial-aid.indigenous	no-identity	通過	題幹與說明不含兩場原住民立委選舉候選人的姓名、族名、黨名、aliases.tsv 登錄的詞與聯合參選標語，也不含候選人自訂的計畫名稱	-	模型判讀	未經獨立複評
-q.education.higher.financial-aid.indigenous-no-presupposition	q.education.higher.financial-aid.indigenous	no-presupposition	通過	題幹只陳述要表態的政策，沒有把有爭議的事實寫成前提	-	模型判讀	未經獨立複評
-q.education.higher.financial-aid.indigenous-plain-language	q.education.higher.financial-aid.indigenous	plain-language	通過	題幹用到的專有名詞在說明欄解釋：學雜費指學生繳交的學費與雜費，減免可以是減收一部分或全額免除。	-	模型判讀	未經獨立複評
-q.education.higher.financial-aid.indigenous-single-proposition	q.education.higher.financial-aid.indigenous	single-proposition	通過	題幹只問「提高原住民學生的學雜費減免」這一個政策方向	-	模型判讀	未經獨立複評
-q.education.higher.financial-aid.indigenous-uniform-terms	q.education.higher.financial-aid.indigenous	uniform-terms	通過	題幹與說明的對象用詞對應詞表的「學雜費」，與配題主張對象欄中屬於本面向的名稱相同	-	模型判讀	未經獨立複評
+q.education.financial-aid.indigenous-answerable	q.education.financial-aid.indigenous	answerable	通過	題幹以「應」詢問是否採行一個政策方向，支持者可選同意、反對者可選不同意，題幹與說明都沒有暗示哪一方正確	-	模型判讀	未經獨立複評
+q.education.financial-aid.indigenous-no-evaluative-words	q.education.financial-aid.indigenous	no-evaluative-words	通過	題幹與說明沒有褒貶、情緒或誇飾用語，已比對評價詞清單（大力、積極、有效、合理、荒謬、偉大、徹底、全力、務實、堅定、堅持、持續、亂象、失敗、美好、驚人、超低、神山、最好、最差）	-	模型判讀	未經獨立複評
+q.education.financial-aid.indigenous-no-identity	q.education.financial-aid.indigenous	no-identity	通過	題幹與說明不含兩場原住民立委選舉候選人的姓名、族名、黨名、aliases.tsv 登錄的詞與聯合參選標語，也不含候選人自訂的計畫名稱	-	模型判讀	未經獨立複評
+q.education.financial-aid.indigenous-no-presupposition	q.education.financial-aid.indigenous	no-presupposition	通過	題幹只陳述要表態的政策，沒有把有爭議的事實寫成前提	-	模型判讀	未經獨立複評
+q.education.financial-aid.indigenous-plain-language	q.education.financial-aid.indigenous	plain-language	通過	題幹用到的專有名詞在說明欄解釋：學雜費指學生繳交的學費與雜費，減免可以是減收一部分或全額免除。	-	模型判讀	未經獨立複評
+q.education.financial-aid.indigenous-single-proposition	q.education.financial-aid.indigenous	single-proposition	通過	題幹只問「提高原住民學生的學雜費減免」這一個政策方向	-	模型判讀	未經獨立複評
+q.education.financial-aid.indigenous-uniform-terms	q.education.financial-aid.indigenous	uniform-terms	通過	題幹與說明的對象用詞對應詞表的「學雜費」，與配題主張對象欄中屬於本面向的名稱相同	-	模型判讀	未經獨立複評
 q.education.higher.student-loans.indigenous-answerable	q.education.higher.student-loans.indigenous	answerable	通過	題幹以「應」詢問是否採行一個政策方向，支持者可選同意、反對者可選不同意，題幹與說明都沒有暗示哪一方正確	-	模型判讀	未經獨立複評
 q.education.higher.student-loans.indigenous-no-evaluative-words	q.education.higher.student-loans.indigenous	no-evaluative-words	通過	題幹與說明沒有褒貶、情緒或誇飾用語，已比對評價詞清單（大力、積極、有效、合理、荒謬、偉大、徹底、全力、務實、堅定、堅持、持續、亂象、失敗、美好、驚人、超低、神山、最好、最差）	-	模型判讀	未經獨立複評
 q.education.higher.student-loans.indigenous-no-identity	q.education.higher.student-loans.indigenous	no-identity	通過	題幹與說明不含候選人姓名、黨名、aliases.tsv 登錄的口號，也不含候選人自訂的計畫名稱	-	模型判讀	未經獨立複評

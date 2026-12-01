@@ -48,9 +48,9 @@ q.economy.industry.tech-liberal-economy	q.economy.industry.tech	liberal-economy	
 q.economy.prices-liberal-economy	q.economy.prices	liberal-economy	-1	1	同意表示由政府介入市場價格，往政府介入一極	模型判讀	未經獨立複評
 q.economy.public-enterprise.business-liberal-economy	q.economy.public-enterprise.business	liberal-economy	-1	0.5	同意表示擴大政府經營事業在市場中的角色，往政府介入一極，權重較低是因為題目只涉及個別公營事業的經營規模	模型判讀	未經獨立複評
 q.education.experimental-liberal-economy	q.education.experimental	liberal-economy	1	0.5	同意表示放寬政府對教育方式的管制，讓家長自行選擇，往市場導向一極，權重較低是因為題目涉及教育選擇而不是市場	模型判讀	未經獨立複評
+q.education.financial-aid.grants-fiscal-restraint	q.education.financial-aid.grants	fiscal-restraint	-1	0.5	同意表示增加政府支出，往擴張支出一極，權重較低是因為支出只是達成題目的手段	模型判讀	未經獨立複評
+q.education.financial-aid.grants-welfare	q.education.financial-aid.grants	welfare	1	0.5	同意表示擴大對學生的給付，往擴大福利一極，權重較低是因為只涉及在學學生	模型判讀	未經獨立複評
 q.education.higher.campuses-fiscal-restraint	q.education.higher.campuses	fiscal-restraint	-1	0.5	同意表示增加政府支出，往擴張支出一極	模型判讀	未經獨立複評
-q.education.higher.financial-aid.grants-fiscal-restraint	q.education.higher.financial-aid.grants	fiscal-restraint	-1	0.5	同意表示增加政府支出，往擴張支出一極，權重較低是因為支出只是達成題目的手段	模型判讀	未經獨立複評
-q.education.higher.financial-aid.grants-welfare	q.education.higher.financial-aid.grants	welfare	1	0.5	同意表示擴大對學生的給付，往擴大福利一極，權重較低是因為只涉及在學學生	模型判讀	未經獨立複評
 q.education.higher.overseas-fiscal-restraint	q.education.higher.overseas	fiscal-restraint	-1	0.5	同意表示增加政府支出，往擴張支出一極	模型判讀	未經獨立複評
 q.education.higher.spending-fiscal-restraint	q.education.higher.spending	fiscal-restraint	-1	0.5	同意表示增加政府支出，往擴張支出一極，權重較低是因為支出只是達成題目的手段	模型判讀	未經獨立複評
 q.education.higher.spending.rural-fiscal-restraint	q.education.higher.spending.rural	fiscal-restraint	-1	0.5	同意表示增加政府支出，往擴張支出一極，權重較低是因為支出只是達成題目的手段	模型判讀	未經獨立複評
@@ -276,8 +276,6 @@ q.welfare.assistance.eligibility-welfare	q.welfare.assistance.eligibility	welfar
 q.welfare.assistance.safety-net-welfare	q.welfare.assistance.safety-net	welfare	1	1	同意表示擴大公共給付或照顧，往擴大福利一極	模型判讀	未經獨立複評
 q.welfare.assistance.support-fiscal-restraint	q.welfare.assistance.support	fiscal-restraint	-1	0.5	同意表示增加政府支出，往擴張支出一極	模型判讀	未經獨立複評
 q.welfare.assistance.support-welfare	q.welfare.assistance.support	welfare	1	1	同意表示擴大公共給付或照顧，往擴大福利一極	模型判讀	未經獨立複評
-q.welfare.assistance.support.resident-insurance-fiscal-restraint	q.welfare.assistance.support.resident-insurance	fiscal-restraint	-1	0.5	同意表示增加政府支出，往擴張支出一極，權重較低是因為支出只是達成題目的手段	模型判讀	未經獨立複評
-q.welfare.assistance.support.resident-insurance-welfare	q.welfare.assistance.support.resident-insurance	welfare	1	0.5	同意表示擴大給付或照顧，往擴大福利一極，權重較低是因為只涉及意外與人身保險	模型判讀	未經獨立複評
 q.welfare.disability-fiscal-restraint	q.welfare.disability	fiscal-restraint	-1	0.5	同意表示增加政府支出，往擴張支出一極，權重較低是因為支出只是達成題目的手段	模型判讀	未經獨立複評
 q.welfare.disability-welfare	q.welfare.disability	welfare	1	1	同意表示擴大公共給付或照顧，往擴大福利一極	模型判讀	未經獨立複評
 q.welfare.disaster-relief-fiscal-restraint	q.welfare.disaster-relief	fiscal-restraint	-1	0.5	同意表示增加政府支出，往擴張支出一極	模型判讀	未經獨立複評
@@ -286,6 +284,8 @@ q.welfare.funeral-fiscal-restraint	q.welfare.funeral	fiscal-restraint	-1	0.5	同
 q.welfare.funeral-welfare	q.welfare.funeral	welfare	1	0.5	同意表示擴大公共給付，往擴大福利一極，權重較低是因為只涉及殯葬	模型判讀	未經獨立複評
 q.welfare.national-pension-fiscal-restraint	q.welfare.national-pension	fiscal-restraint	-1	0.5	同意表示增加政府支出，往擴張支出一極	模型判讀	未經獨立複評
 q.welfare.national-pension-welfare	q.welfare.national-pension	welfare	1	1	同意表示擴大公共給付或照顧，往擴大福利一極	模型判讀	未經獨立複評
+q.welfare.resident-insurance-fiscal-restraint	q.welfare.resident-insurance	fiscal-restraint	-1	0.5	同意表示增加政府支出，往擴張支出一極，權重較低是因為支出只是達成題目的手段	模型判讀	未經獨立複評
+q.welfare.resident-insurance-welfare	q.welfare.resident-insurance	welfare	1	0.5	同意表示擴大給付或照顧，往擴大福利一極，權重較低是因為只涉及意外與人身保險	模型判讀	未經獨立複評
 q.welfare.senior-fiscal-restraint	q.welfare.senior	fiscal-restraint	-1	0.5	同意表示增加政府支出，往擴張支出一極，權重較低是因為支出只是達成題目的手段	模型判讀	未經獨立複評
 q.welfare.senior-welfare	q.welfare.senior	welfare	1	1	同意表示擴大公共給付或照顧，往擴大福利一極	模型判讀	未經獨立複評
 q.welfare.senior.benefits-fiscal-restraint	q.welfare.senior.benefits	fiscal-restraint	-1	0.5	同意表示增加政府支出，往擴張支出一極，權重較低是因為支出只是達成題目的手段	模型判讀	未經獨立複評

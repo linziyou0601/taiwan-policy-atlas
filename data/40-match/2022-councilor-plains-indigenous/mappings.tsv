@@ -77,7 +77,7 @@
 10-005-07-1-005-m1	10-005-07-1-005	regional.tribal.urban	q.regional.tribal.urban	1	強烈支持	1	原文提出增加都市原住民發展的經費與設施的具體做法	監督建設都會區原住民聚會所	模型判讀	未經獨立複評
 10-005-07-1-006-m1	10-005-07-1-006	welfare.assistance.safety-net	q.welfare.assistance.safety-net	1	強烈支持	1	原文提出擴大社會安全網的服務的具體做法	強化原住民福利政策宣導，專案聘用人員協助完善相關申請文件	模型判讀	未經獨立複評
 10-005-07-1-007-m1	10-005-07-1-007	labor.employment.promotion	q.labor.employment.promotion	1	強烈支持	1	原文提出擴大就業促進的補助與服務的具體做法	解決原住民失業與轉業問題，加強培訓輔導職業技能機制	模型判讀	未經獨立複評
-10-005-07-1-008-m1	10-005-07-1-008	education.higher.financial-aid	q.education.higher.financial-aid	1	強烈反對	1	原文提出「爭取國小國中高中大學學費全額補助」，是各級學校全面免除學雜費的做法，與只對經濟弱勢學生減免相反，判為強烈反對	爭取國小國中高中大學學費全額補助	模型判讀	未經獨立複評
+10-005-07-1-008-m1	10-005-07-1-008	education.financial-aid	q.education.financial-aid	2	強烈反對	1	原文提出「爭取國小國中高中大學學費全額補助」，是各級學校全面免除學雜費的做法，與只對經濟弱勢學生減免相反，判為強烈反對	爭取國小國中高中大學學費全額補助	模型判讀	未經獨立複評
 10-005-07-1-009-m1	10-005-07-1-009	education.higher.overseas	q.education.higher.overseas	1	強烈支持	1	原文提出增加學生海外學習的補助的具體做法	專案協助原民青年出國留學與比賽	模型判讀	未經獨立複評
 10-005-07-1-010-m1	10-005-07-1-010	long-term-care.community.home-care	q.long-term-care.community.home-care	1	支持	1	原文方向與擴大居家與社區長照服務相同，但沒有寫出具體做法，判為支持	提升原住民耆老、弱勢的居家與日托照顧品質	模型判讀	未經獨立複評
 10-005-07-1-011-m1	10-005-07-1-011	long-term-care.workforce	q.long-term-care.workforce	1	強烈支持	1	原文直接提出提高照顧服務員的待遇，與題目命題相同	提升文化健康站照服員待遇與法律權益保障	模型判讀	未經獨立複評
@@ -466,7 +466,7 @@
 10-015-06-4-010-m1	10-015-06-4-010	culture.ethnic.indigenous-culture	q.culture.ethnic.indigenous-culture	1	強烈支持	1	原文提出增加原住民族文化保存與推廣的投入的具體做法	建立部落文化資料庫平台，提供部落青年田調口訪資源	模型判讀	未經獨立複評
 10-015-06-4-011-m1	10-015-06-4-011	culture.ethnic.indigenous-culture	q.culture.ethnic.indigenous-culture	1	支持	1	原文只寫擴大文化傳承工作，方向相同但沒有寫出做法，判為支持	爭取資源，擴大各部落各類型文化傳承工作	模型判讀	未經獨立複評
 10-015-06-4-012-m1	10-015-06-4-012	culture.ethnic.indigenous-education	q.culture.ethnic.indigenous-education	1	強烈支持	1	原文直接提出擴充原住民族教育，與題目命題相同	擴大推動民族教育	模型判讀	未經獨立複評
-10-015-06-4-013-m1	10-015-06-4-013	education.higher.financial-aid	q.education.higher.financial-aid.student-aid	1	強烈支持	1	原文提出擴大原住民學生的弱勢助學的具體做法	提高原住民學生教育獎學金	模型判讀	未經獨立複評
+10-015-06-4-013-m1	10-015-06-4-013	education.financial-aid	q.education.financial-aid.student-aid	2	強烈支持	1	原文提出擴大原住民學生的弱勢助學的具體做法	提高原住民學生教育獎學金	模型判讀	未經獨立複評
 10-015-06-4-014-m1	10-015-06-4-014	labor.employment.promotion	q.labor.employment.promotion	1	強烈支持	1	原文提出擴大就業促進的補助與服務的具體做法	鼓勵投入軍警、輔導國考擔任公教人員	模型判讀	未經獨立複評
 10-015-07-1-001-m1	10-015-07-1-001	regional.tribal.infrastructure	q.regional.tribal.infrastructure	1	支持	1	原文只寫加強部落基層建設，方向相同但沒有寫出建設項目，判為支持	全力監督縣政各項業務，加強部落基層建設，為民喉舌，爭取福利	模型判讀	未經獨立複評
 10-015-07-1-002-m1	10-015-07-1-002	governance.indigenous-land.reserve-rights	q.governance.indigenous-land.reserve-rights	1	強烈支持	1	原文提出保障原住民保留地的權利的具體做法	全力爭取增劃編原住民保留地	模型判讀	未經獨立複評
@@ -561,7 +561,7 @@
 10-017-08-3-006-m1	10-017-08-3-006	education.school.after-school	q.education.school.after-school	1	強烈支持	1	原文提出增加課後照顧的服務的具體做法	兒童課輔	模型判讀	未經獨立複評
 10-017-08-3-007-m1	10-017-08-3-007	culture.ethnic.indigenous-education	q.culture.ethnic.indigenous-education	1	強烈支持	1	原文提出擴充原住民族教育的具體做法	充實原民教育課程	模型判讀	未經獨立複評
 10-017-08-3-008-m1	10-017-08-3-008	culture.ethnic.indigenous-education	q.culture.ethnic.indigenous-education	1	強烈支持	1	原文提出擴充原住民族教育的具體做法	推展部大教育取得大專學位	模型判讀	未經獨立複評
-10-017-08-3-009-m1	10-017-08-3-009	education.higher.financial-aid	q.education.higher.financial-aid.student-aid	1	強烈支持	1	原文提出擴大原住民學生的弱勢助學的具體做法	原住民子女教育獎助學金	模型判讀	未經獨立複評
+10-017-08-3-009-m1	10-017-08-3-009	education.financial-aid	q.education.financial-aid.student-aid	2	強烈支持	1	原文提出擴大原住民學生的弱勢助學的具體做法	原住民子女教育獎助學金	模型判讀	未經獨立複評
 10-017-08-3-010-m1	10-017-08-3-010	culture.ethnic.indigenous-education	q.culture.ethnic.indigenous-education	1	強烈支持	1	原文提出擴充原住民族教育的具體做法	持續爭取原住民部落大學經費	模型判讀	未經獨立複評
 10-017-08-3-011-m1	10-017-08-3-011	family.allowance	q.family.allowance	1	強烈支持	1	原文提出增加對育兒家庭的現金補助的具體做法	增加育兒津貼	模型判讀	未經獨立複評
 10-017-08-3-012-m1	10-017-08-3-012	family.childcare	q.family.childcare.fee-subsidy	1	強烈支持	0.5	原文提出提高托育費用的補助的具體做法	托育津貼補助	模型判讀	未經獨立複評
@@ -793,7 +793,7 @@
 65-000-12-7-016-m1	65-000-12-7-016	culture.sports.athletes	q.culture.sports.athletes	1	強烈支持	1	原文提出增加培育競技運動人才的資源的具體做法	培養原住民體育人才第二專長協助轉業	模型判讀	未經獨立複評
 65-000-12-7-017-m1	65-000-12-7-017	economy.finance.inclusion	q.economy.finance.inclusion	1	支持	1	原文辦理理財講座與諮詢，方向與協助原住民取得金融服務相近，但只是財務管理的教育，判為支持	辦理理財理債講座及諮詢，協助族人做好財務管理生活沒煩惱	模型判讀	未經獨立複評
 65-000-12-8-001-m1	65-000-12-8-001	regional.tribal.economy	q.regional.tribal.economy	1	強烈支持	1	原文提出增加對部落產業的補助與產銷協助的具體做法	爭取預算於都會精華區定期舉辦原住民美食、手工藝商城，拓展商機	模型判讀	未經獨立複評
-65-000-12-8-002-m1	65-000-12-8-002	education.higher.financial-aid	q.education.higher.financial-aid.student-aid	1	強烈支持	1	原文提出擴大原住民學生的弱勢助學的具體做法	對於大專院校原資中心予以保障獎學金名額	模型判讀	未經獨立複評
+65-000-12-8-002-m1	65-000-12-8-002	education.financial-aid	q.education.financial-aid.student-aid	2	強烈支持	1	原文提出擴大原住民學生的弱勢助學的具體做法	對於大專院校原資中心予以保障獎學金名額	模型判讀	未經獨立複評
 65-000-12-8-003-m1	65-000-12-8-003	culture.ethnic.indigenous-education	q.culture.ethnic.indigenous-education	1	支持	1	原文方向與擴充原住民族教育相同，但沒有寫出具體做法，判為支持	並強化原資中心的功能，讓原住民學子在就學上能順利學習	模型判讀	未經獨立複評
 65-000-12-8-004-m1	65-000-12-8-004	regional.tribal.economy	q.regional.tribal.economy	1	強烈支持	1	原文提出增加對部落產業的補助與產銷協助的具體做法	編列預算推動原住民傳統產業及工藝，還有文化創業產業課程	模型判讀	未經獨立複評
 65-000-12-8-005-m1	65-000-12-8-005	culture.civic-groups	q.culture.civic-groups	1	強烈支持	1	原文提出增加對民間團體的補助的具體做法	提高原住民社會團體之補助，以好運作其效用	模型判讀	未經獨立複評
@@ -822,12 +822,12 @@
 66-000-15-2-002-m1	66-000-15-2-002	justice.legal-aid	q.justice.legal-aid	1	支持	1	原文成立協助勞工財務糾紛的基金會，方向與擴大法律扶助相同，但沒有寫出法律服務的內容，判為支持	推動成立基層劳工財務糾份基金會，顧主於劳工的問題	模型判讀	未經獨立複評
 66-000-15-3-001-m1	66-000-15-3-001	family.childcare.public-supply	-	-	-	1	原文只談原住民幼兒的錄取名額，與托育由政府或民間業者提供無關	-	模型判讀	未經獨立複評
 66-000-15-3-002-m1	66-000-15-3-002	family.allowance	q.family.allowance	1	強烈支持	1	原文提出增加對育兒家庭的現金補助的具體做法	爭取增加0~6歲原住民幼童幼教補助及提高生活教育津貼，減輕族人教育經費負擔	模型判讀	未經獨立複評
-66-000-15-3-003-m1	66-000-15-3-003	education.higher.financial-aid	q.education.higher.financial-aid.student-aid	1	強烈支持	1	原文提出擴大原住民學生的弱勢助學的具體做法	爭取提高臺中市原住民青少年學生獎學金	模型判讀	未經獨立複評
+66-000-15-3-003-m1	66-000-15-3-003	education.financial-aid	q.education.financial-aid.student-aid	2	強烈支持	1	原文提出擴大原住民學生的弱勢助學的具體做法	爭取提高臺中市原住民青少年學生獎學金	模型判讀	未經獨立複評
 66-000-15-3-004-m1	66-000-15-3-004	culture.sports.athletes	q.culture.sports.athletes	1	強烈支持	0.5	原文提出增加培育競技運動人才的資源的具體做法	爭取擴大體育、藝文教育人才的培育經費預算	模型判讀	未經獨立複評
 66-000-15-3-004-m2	66-000-15-3-004	culture.ethnic.indigenous-culture	q.culture.ethnic.indigenous-culture	1	強烈支持	0.5	原文提出增加原住民族文化保存與推廣的投入的具體做法	爭取擴大體育、藝文教育人才的培育經費預算	模型判讀	未經獨立複評
 66-000-15-3-005-m1	66-000-15-3-005	education.teachers.indigenous	q.education.teachers.indigenous.training	1	強烈支持	0.5	原文提出增加原住民族師資的培育與進修的具體做法	並規劃臺中市原住民族教育人才培育要點	模型判讀	未經獨立複評
 66-000-15-3-005-m2	66-000-15-3-005	education.teachers.indigenous	q.education.teachers.indigenous	1	強烈支持	0.5	原文的做法屬於子題「政府應增加原住民族師資的培育與進修。」，方向與母題的增加對原住民族師資的投入相同，依子題的判讀判為強烈支持	並規劃臺中市原住民族教育人才培育要點	模型判讀	未經獨立複評
-66-000-15-3-006-m1	66-000-15-3-006	education.higher.financial-aid	-	-	-	1	原文依原住民身分補助學費，沒有寫出依家庭所得減免或全面免除，與題目的方向無法判斷	-	模型判讀	未經獨立複評
+66-000-15-3-006-m1	66-000-15-3-006	education.financial-aid	-	-	-	1	原文依原住民身分補助學費，沒有寫出依家庭所得減免或全面免除，與題目的方向無法判斷	-	模型判讀	未經獨立複評
 66-000-15-3-007-m1	66-000-15-3-007	education.teachers.indigenous	q.education.teachers.indigenous	1	強烈支持	1	原文提出增加對原住民族師資的投入的具體做法	爭取原住民族語教師正式名額	模型判讀	未經獨立複評
 66-000-15-3-008-m1	66-000-15-3-008	culture.language.indigenous-revitalization	q.culture.language.indigenous-revitalization	1	強烈支持	1	原文提出增加族語復振的資源的具體做法	並規劃臺中市原住民族語振興要點	模型判讀	未經獨立複評
 66-000-15-3-009-m1	66-000-15-3-009	housing.supply.social	q.housing.supply.social	1	強烈支持	1	原文提出增加對社會住宅的投入的具體做法	爭取都會區原住民社會住宅建置	模型判讀	未經獨立複評
@@ -955,10 +955,10 @@
 68-000-13-4-001-m1	68-000-13-4-001	welfare.assistance.support	q.welfare.assistance.support	1	支持	1	原文方向與擴大對弱勢者的社會救助相同，但沒有寫出具體做法，判為支持	持續關懷獨居長輩、低收、中低收及弱勢家庭	模型判讀	未經獨立複評
 68-000-13-4-002-m1	68-000-13-4-002	education.lifelong	q.education.lifelong	1	強烈支持	1	原文提出增加終身學習的公共資源的具體做法	持續推廣教育（學分班、大專院校等，充實大家的精神生活以及為來競爭力	模型判讀	未經獨立複評
 68-000-13-4-003-m1	68-000-13-4-003	welfare.assistance.support	q.welfare.assistance.support	1	支持	1	原文方向與擴大對弱勢者的社會救助相同，但沒有寫出具體做法，判為支持	爭取弱勢家庭求助	模型判讀	未經獨立複評
-68-000-13-4-004-m1	68-000-13-4-004	education.higher.financial-aid	q.education.higher.financial-aid.student-aid	1	強烈支持	1	原文提出擴大原住民學生的弱勢助學的具體做法	優秀學生獎學金發放	模型判讀	未經獨立複評
+68-000-13-4-004-m1	68-000-13-4-004	education.financial-aid	q.education.financial-aid.student-aid	2	強烈支持	1	原文提出擴大原住民學生的弱勢助學的具體做法	優秀學生獎學金發放	模型判讀	未經獨立複評
 68-000-13-4-005-m1	68-000-13-4-005	regional.tribal.economy	q.regional.tribal.economy	1	強烈支持	1	原文提出增加對部落產業的補助與產銷協助的具體做法	舉辦各項文創活動，文化經濟的發展需以藝文產業內容為核心	模型判讀	未經獨立複評
 68-000-13-5-001-m1	68-000-13-5-001	family.childcare	q.family.childcare	1	強烈支持	1	原文提出增加托育服務的公共投入的具體做法	爭取廣設公立、民營托幼機構	模型判讀	未經獨立複評
-68-000-13-5-002-m1	68-000-13-5-002	education.higher.financial-aid	-	-	-	1	原文只寫提升各項教育補助，沒有寫出補助的對象是經濟弱勢還是全體學生，與題目的方向無法判斷	-	模型判讀	未經獨立複評
+68-000-13-5-002-m1	68-000-13-5-002	education.financial-aid	-	-	-	1	原文只寫提升各項教育補助，沒有寫出補助的對象是經濟弱勢還是全體學生，與題目的方向無法判斷	-	模型判讀	未經獨立複評
 68-000-13-5-003-m1	68-000-13-5-003	culture.ethnic.indigenous-education	q.culture.ethnic.indigenous-education	1	強烈支持	0.5	原文提出擴充原住民族教育的具體做法	落實都會區國中小原民重點學校推動原住民族教育，確保各族語言傳承，依桃園市原住民族語言發展計畫，提升學習族語意識，規劃階段教學、族群知識為本之課程，有效提升語言復振工作	模型判讀	未經獨立複評
 68-000-13-5-003-m2	68-000-13-5-003	culture.language.indigenous-revitalization	q.culture.language.indigenous-revitalization	1	強烈支持	0.5	原文提出增加族語復振的資源的具體做法	落實都會區國中小原民重點學校推動原住民族教育，確保各族語言傳承，依桃園市原住民族語言發展計畫，提升學習族語意識，規劃階段教學、族群知識為本之課程，有效提升語言復振工作	模型判讀	未經獨立複評
 68-000-13-5-004-m1	68-000-13-5-004	regional.tribal.economy	q.regional.tribal.economy	1	強烈支持	1	原文提出增加對部落產業的補助與產銷協助的具體做法	推動原住民觀光夜市，整合文化創意產業，農耕示範區農業暨傳統美食文化，增加經濟效能	模型判讀	未經獨立複評
@@ -980,7 +980,7 @@
 68-000-13-6-007-m2	68-000-13-6-007	family.childcare	q.family.childcare	1	強烈支持	0.5	原文提出增加托育服務的公共投入的具體做法	推動成立一區一原民族語幼兒園	模型判讀	未經獨立複評
 68-000-13-6-008-m1	68-000-13-6-008	culture.language.indigenous-revitalization	q.culture.language.indigenous-revitalization	1	支持	1	原文方向與增加族語復振的資源相同，但沒有寫出具體做法，判為支持	加速族語學習環境資源優化	模型判讀	未經獨立複評
 68-000-13-6-009-m1	68-000-13-6-009	family.allowance	q.family.allowance	1	強烈支持	1	原文提出增加對育兒家庭的現金補助的具體做法	爭取育兒津貼0-6歲福利再加碼	模型判讀	未經獨立複評
-68-000-13-6-010-m1	68-000-13-6-010	education.higher.financial-aid	q.education.higher.financial-aid	1	反對	0.5	原文「國小至高中學雜費營養午餐全免」是不分所得的免學雜費，與只對經濟弱勢學生減免相反，但只涵蓋部分學校階段或沒有寫出涵蓋範圍，判為反對	國小至高中學雜費營養午餐全免	模型判讀	未經獨立複評
+68-000-13-6-010-m1	68-000-13-6-010	education.financial-aid	q.education.financial-aid	2	反對	0.5	原文「國小至高中學雜費營養午餐全免」是不分所得的免學雜費，與只對經濟弱勢學生減免相反，但只涵蓋部分學校階段或沒有寫出涵蓋範圍，判為反對	國小至高中學雜費營養午餐全免	模型判讀	未經獨立複評
 68-000-13-6-010-m2	68-000-13-6-010	education.school.lunch	q.education.school.lunch	1	強烈支持	0.5	原文提出增加學校午餐的經費的具體做法	國小至高中學雜費營養午餐全免	模型判讀	未經獨立複評
 68-000-13-6-011-m1	68-000-13-6-011	welfare.assistance.support	q.welfare.assistance.support	1	強烈支持	1	原文提出擴大對弱勢者的社會救助的具體做法	推動各區原民生活急難救助站服務	模型判讀	未經獨立複評
 68-000-13-6-012-m1	68-000-13-6-012	long-term-care.community.home-care	q.long-term-care.community.home-care	1	強烈支持	1	原文提出擴大居家與社區長照服務的具體做法	爭取各區建置原民長照中心	模型判讀	未經獨立複評

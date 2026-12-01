@@ -13,8 +13,8 @@ q.culture.language.indigenous-digital-fiscal-restraint	q.culture.language.indige
 q.culture.language.indigenous-revitalization-fiscal-restraint	q.culture.language.indigenous-revitalization	fiscal-restraint	-1	0.5	同意表示增加政府支出，往擴張支出一極	模型判讀	未經獨立複評
 q.culture.sports.athletes.indigenous-fiscal-restraint	q.culture.sports.athletes.indigenous	fiscal-restraint	-1	0.5	同意表示增加政府支出，往擴張支出一極	模型判讀	未經獨立複評
 q.education.curriculum.review.indigenous-history-liberal-society	q.education.curriculum.review.indigenous-history	liberal-society	1	0.5	同意表示擴大族群自主，往自由多元一極；題目問的是族群權利，與性別、家庭自主只是間接相關	模型判讀	未經獨立複評
-q.education.higher.financial-aid.indigenous-fiscal-restraint	q.education.higher.financial-aid.indigenous	fiscal-restraint	-1	0.5	同意表示增加政府支出，往擴張支出一極	模型判讀	未經獨立複評
-q.education.higher.financial-aid.indigenous-welfare	q.education.higher.financial-aid.indigenous	welfare	1	1	同意表示擴大公共給付或照顧，往擴大福利一極	模型判讀	未經獨立複評
+q.education.financial-aid.indigenous-fiscal-restraint	q.education.financial-aid.indigenous	fiscal-restraint	-1	0.5	同意表示增加政府支出，往擴張支出一極	模型判讀	未經獨立複評
+q.education.financial-aid.indigenous-welfare	q.education.financial-aid.indigenous	welfare	1	1	同意表示擴大公共給付或照顧，往擴大福利一極	模型判讀	未經獨立複評
 q.education.teachers.indigenous-fiscal-restraint	q.education.teachers.indigenous	fiscal-restraint	-1	0.5	同意表示增加政府支出，往擴張支出一極，權重較低是因為支出只是達成題目的手段	模型判讀	未經獨立複評
 q.education.teachers.indigenous.pay-fiscal-restraint	q.education.teachers.indigenous.pay	fiscal-restraint	-1	0.5	同意表示增加政府支出，往擴張支出一極，權重較低是因為支出只是達成題目的手段	模型判讀	未經獨立複評
 q.education.teachers.indigenous.training-fiscal-restraint	q.education.teachers.indigenous.training	fiscal-restraint	-1	0.5	同意表示增加政府支出，往擴張支出一極，權重較低是因為支出只是達成題目的手段	模型判讀	未經獨立複評

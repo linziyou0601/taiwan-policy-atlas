@@ -321,6 +321,20 @@ q.education.digital-skills-no-presupposition	q.education.digital-skills	no-presu
 q.education.digital-skills-plain-language	q.education.digital-skills	plain-language	通過	題幹用到的專有名詞在說明欄解釋：人工智慧教育指教導人工智慧的原理與應用，各年齡層包括在學學生與離開學校的成人。	-	模型判讀	未經獨立複評
 q.education.digital-skills-single-proposition	q.education.digital-skills	single-proposition	通過	題幹只問「人工智慧教育」這一個政策方向	-	模型判讀	未經獨立複評
 q.education.digital-skills-uniform-terms	q.education.digital-skills	uniform-terms	通過	對象用詞對應詞表的「人工智慧教育」，與配題主張的對象欄使用同一個詞	-	模型判讀	未經獨立複評
+q.education.financial-aid-answerable	q.education.financial-aid	answerable	通過	題幹是中央政府施行的選擇性減免，主張全面免學雜費的人可選不同意，主張只照顧弱勢的人可選同意，說明並列兩種主張，沒有暗示哪一方正確	教育部〈大專校院弱勢學生助學計畫〉（家庭年所得 70 萬元以下）；教育部十二年國民基本教育高中免學費方案（2014 年 8 月至 2024 年 1 月，家庭年所得 148 萬元以下的高中學生免學費）	模型判讀	未經獨立複評
+q.education.financial-aid-no-evaluative-words	q.education.financial-aid	no-evaluative-words	通過	題幹與說明沒有褒貶、情緒或誇飾用語，已比對評價詞清單（大力、積極、有效、合理、荒謬、偉大、徹底、全力、務實、堅定、堅持、持續、亂象、失敗、美好、驚人、超低、神山、最好、最差）	-	模型判讀	未經獨立複評
+q.education.financial-aid-no-identity	q.education.financial-aid	no-identity	通過	題幹與說明不含 2026 直轄市長、縣市長選舉參選者的姓名、族名、黨名與 aliases.tsv 登錄的詞，也不含參選者自訂的計畫名稱	-	模型判讀	未經獨立複評
+q.education.financial-aid-no-presupposition	q.education.financial-aid	no-presupposition	通過	題幹只陳述要表態的政策，沒有把有爭議的事實寫成前提	-	模型判讀	未經獨立複評
+q.education.financial-aid-plain-language	q.education.financial-aid	plain-language	通過	說明解釋學雜費與選擇性減免的意思	-	模型判讀	未經獨立複評
+q.education.financial-aid-single-proposition	q.education.financial-aid	single-proposition	通過	題目只問學雜費減免要不要限於經濟弱勢的學生	-	模型判讀	未經獨立複評
+q.education.financial-aid-uniform-terms	q.education.financial-aid	uniform-terms	通過	對象使用詞表的「學雜費」	-	模型判讀	未經獨立複評
+q.education.financial-aid.grants-answerable	q.education.financial-aid.grants	answerable	通過	題幹以「應」詢問是否採行一個政策方向，支持者可選同意、反對者可選不同意，題幹與說明都沒有暗示哪一方正確	-	模型判讀	未經獨立複評
+q.education.financial-aid.grants-no-evaluative-words	q.education.financial-aid.grants	no-evaluative-words	通過	題幹與說明沒有褒貶、情緒或誇飾用語，已比對評價詞清單（大力、積極、有效、合理、荒謬、偉大、徹底、全力、務實、堅定、堅持、持續、亂象、失敗、美好、驚人、超低、神山、最好、最差）	-	模型判讀	未經獨立複評
+q.education.financial-aid.grants-no-identity	q.education.financial-aid.grants	no-identity	通過	題幹與說明不含 2026 直轄市長、縣市長選舉參選者的姓名、族名、黨名與 aliases.tsv 登錄的詞，也不含參選者自訂的計畫名稱	-	模型判讀	未經獨立複評
+q.education.financial-aid.grants-no-presupposition	q.education.financial-aid.grants	no-presupposition	通過	題幹只陳述要表態的政策，沒有把有爭議的事實寫成前提，現況只寫在說明欄	-	模型判讀	未經獨立複評
+q.education.financial-aid.grants-plain-language	q.education.financial-aid.grants	plain-language	通過	題幹用到的專有名詞在說明欄解釋：就學補助的項目、發給的依據與擴大的方式	-	模型判讀	未經獨立複評
+q.education.financial-aid.grants-single-proposition	q.education.financial-aid.grants	single-proposition	通過	題幹只問擴大「就學補助」這一個方向，獎學金、助學金與教育津貼都是政府發給學生的就學補助	-	模型判讀	未經獨立複評
+q.education.financial-aid.grants-uniform-terms	q.education.financial-aid.grants	uniform-terms	通過	對象用詞對應詞表的「就學補助」，與配題主張的對象欄使用同一個詞；部分主張的對象是「弱勢助學」，即依家庭經濟狀況發給的就學補助，屬於同一概念的子項	-	模型判讀	未經獨立複評
 q.education.higher.campuses-answerable	q.education.higher.campuses	answerable	通過	題幹以「應」詢問是否採行一個政策方向，支持者可選同意、反對者可選不同意，題幹與說明都沒有暗示哪一方正確	-	模型判讀	未經獨立複評
 q.education.higher.campuses-no-evaluative-words	q.education.higher.campuses	no-evaluative-words	通過	題幹與說明沒有褒貶、情緒或誇飾用語，已比對評價詞清單（大力、積極、有效、合理、荒謬、偉大、徹底、全力、務實、堅定、堅持、持續、亂象、失敗、美好、驚人、超低、神山、最好、最差）	-	模型判讀	未經獨立複評
 q.education.higher.campuses-no-identity	q.education.higher.campuses	no-identity	通過	題幹與說明不含 2026 直轄市長、縣市長選舉參選者的姓名、族名、黨名與 aliases.tsv 登錄的詞，也不含參選者自訂的計畫名稱	-	模型判讀	未經獨立複評
@@ -328,20 +342,6 @@ q.education.higher.campuses-no-presupposition	q.education.higher.campuses	no-pre
 q.education.higher.campuses-plain-language	q.education.higher.campuses	plain-language	通過	題幹用到的專有名詞在說明欄解釋：增設指國立大學在原有校地以外設立新的校區，或新設學院，例如在大學較少的縣市設立分校區。	-	模型判讀	未經獨立複評
 q.education.higher.campuses-single-proposition	q.education.higher.campuses	single-proposition	通過	題幹只問增設國立大學的校區與學院這一個方向，校區與學院都是大學增加的教學單位	-	模型判讀	未經獨立複評
 q.education.higher.campuses-uniform-terms	q.education.higher.campuses	uniform-terms	通過	對象用詞對應詞表的「大學校區與學院」，與配題主張的對象欄使用同一個詞	-	模型判讀	未經獨立複評
-q.education.higher.financial-aid-answerable	q.education.higher.financial-aid	answerable	通過	題幹是中央政府施行的選擇性減免，主張全面免學雜費的人可選不同意，主張只照顧弱勢的人可選同意，說明並列兩種主張，沒有暗示哪一方正確	教育部〈大專校院弱勢學生助學計畫〉（家庭年所得 70 萬元以下）；教育部十二年國民基本教育高中免學費方案（2014 年 8 月至 2024 年 1 月，家庭年所得 148 萬元以下的高中學生免學費）	模型判讀	未經獨立複評
-q.education.higher.financial-aid-no-evaluative-words	q.education.higher.financial-aid	no-evaluative-words	通過	題幹與說明沒有褒貶、情緒或誇飾用語，已比對評價詞清單（大力、積極、有效、合理、荒謬、偉大、徹底、全力、務實、堅定、堅持、持續、亂象、失敗、美好、驚人、超低、神山、最好、最差）	-	模型判讀	未經獨立複評
-q.education.higher.financial-aid-no-identity	q.education.higher.financial-aid	no-identity	通過	題幹與說明不含 2026 直轄市長、縣市長選舉參選者的姓名、族名、黨名與 aliases.tsv 登錄的詞，也不含參選者自訂的計畫名稱	-	模型判讀	未經獨立複評
-q.education.higher.financial-aid-no-presupposition	q.education.higher.financial-aid	no-presupposition	通過	題幹只陳述要表態的政策，沒有把有爭議的事實寫成前提	-	模型判讀	未經獨立複評
-q.education.higher.financial-aid-plain-language	q.education.higher.financial-aid	plain-language	通過	說明解釋學雜費與選擇性減免的意思	-	模型判讀	未經獨立複評
-q.education.higher.financial-aid-single-proposition	q.education.higher.financial-aid	single-proposition	通過	題目只問學雜費減免要不要限於經濟弱勢的學生	-	模型判讀	未經獨立複評
-q.education.higher.financial-aid-uniform-terms	q.education.higher.financial-aid	uniform-terms	通過	對象使用詞表的「學雜費」	-	模型判讀	未經獨立複評
-q.education.higher.financial-aid.grants-answerable	q.education.higher.financial-aid.grants	answerable	通過	題幹以「應」詢問是否採行一個政策方向，支持者可選同意、反對者可選不同意，題幹與說明都沒有暗示哪一方正確	-	模型判讀	未經獨立複評
-q.education.higher.financial-aid.grants-no-evaluative-words	q.education.higher.financial-aid.grants	no-evaluative-words	通過	題幹與說明沒有褒貶、情緒或誇飾用語，已比對評價詞清單（大力、積極、有效、合理、荒謬、偉大、徹底、全力、務實、堅定、堅持、持續、亂象、失敗、美好、驚人、超低、神山、最好、最差）	-	模型判讀	未經獨立複評
-q.education.higher.financial-aid.grants-no-identity	q.education.higher.financial-aid.grants	no-identity	通過	題幹與說明不含 2026 直轄市長、縣市長選舉參選者的姓名、族名、黨名與 aliases.tsv 登錄的詞，也不含參選者自訂的計畫名稱	-	模型判讀	未經獨立複評
-q.education.higher.financial-aid.grants-no-presupposition	q.education.higher.financial-aid.grants	no-presupposition	通過	題幹只陳述要表態的政策，沒有把有爭議的事實寫成前提，現況只寫在說明欄	-	模型判讀	未經獨立複評
-q.education.higher.financial-aid.grants-plain-language	q.education.higher.financial-aid.grants	plain-language	通過	題幹用到的專有名詞在說明欄解釋：就學補助的項目、發給的依據與擴大的方式	-	模型判讀	未經獨立複評
-q.education.higher.financial-aid.grants-single-proposition	q.education.higher.financial-aid.grants	single-proposition	通過	題幹只問擴大「就學補助」這一個方向，獎學金、助學金與教育津貼都是政府發給學生的就學補助	-	模型判讀	未經獨立複評
-q.education.higher.financial-aid.grants-uniform-terms	q.education.higher.financial-aid.grants	uniform-terms	通過	對象用詞對應詞表的「就學補助」，與配題主張的對象欄使用同一個詞；部分主張的對象是「弱勢助學」，即依家庭經濟狀況發給的就學補助，屬於同一概念的子項	-	模型判讀	未經獨立複評
 q.education.higher.overseas-answerable	q.education.higher.overseas	answerable	通過	題幹以「應」詢問是否採行一個政策方向，支持者可選同意、反對者可選不同意，題幹與說明都沒有暗示哪一方正確	-	模型判讀	未經獨立複評
 q.education.higher.overseas-no-evaluative-words	q.education.higher.overseas	no-evaluative-words	通過	題幹與說明沒有褒貶、情緒或誇飾用語，已比對評價詞清單（大力、積極、有效、合理、荒謬、偉大、徹底、全力、務實、堅定、堅持、持續、亂象、失敗、美好、驚人、超低、神山、最好、最差）	-	模型判讀	未經獨立複評
 q.education.higher.overseas-no-identity	q.education.higher.overseas	no-identity	通過	題幹與說明不含 2026 直轄市長、縣市長選舉參選者的姓名、族名、黨名與 aliases.tsv 登錄的詞，也不含參選者自訂的計畫名稱	-	模型判讀	未經獨立複評
@@ -1714,13 +1714,6 @@ q.welfare.assistance.support-no-presupposition	q.welfare.assistance.support	no-p
 q.welfare.assistance.support-plain-language	q.welfare.assistance.support	plain-language	通過	題幹用到的專有名詞在說明欄解釋：社會救助指政府對生活困難者提供的生活扶助、安置與急難救助，弱勢者包括無家者、失智長者與經濟困難的家庭。	-	模型判讀	未經獨立複評
 q.welfare.assistance.support-single-proposition	q.welfare.assistance.support	single-proposition	通過	題幹只問擴大「社會救助」這一個政策方向	-	模型判讀	未經獨立複評
 q.welfare.assistance.support-uniform-terms	q.welfare.assistance.support	uniform-terms	通過	對象用詞對應詞表的「社會救助」，對象欄的「高齡者保障」是說明列出的失智長者協助	-	模型判讀	未經獨立複評
-q.welfare.assistance.support.resident-insurance-answerable	q.welfare.assistance.support.resident-insurance	answerable	通過	題幹以「應」詢問是否採行一個政策方向，支持者可選同意、反對者可選不同意，題幹與說明都沒有暗示哪一方正確	-	模型判讀	未經獨立複評
-q.welfare.assistance.support.resident-insurance-no-evaluative-words	q.welfare.assistance.support.resident-insurance	no-evaluative-words	通過	題幹與說明沒有褒貶、情緒或誇飾用語，已比對評價詞清單（大力、積極、有效、合理、荒謬、偉大、徹底、全力、務實、堅定、堅持、持續、亂象、失敗、美好、驚人、超低、神山、最好、最差）	-	模型判讀	未經獨立複評
-q.welfare.assistance.support.resident-insurance-no-identity	q.welfare.assistance.support.resident-insurance	no-identity	通過	題幹與說明不含 2026 直轄市長、縣市長選舉參選者的姓名、族名、黨名與 aliases.tsv 登錄的詞，也不含參選者自訂的計畫名稱	-	模型判讀	未經獨立複評
-q.welfare.assistance.support.resident-insurance-no-presupposition	q.welfare.assistance.support.resident-insurance	no-presupposition	通過	題幹只陳述要表態的政策，沒有把有爭議的事實寫成前提	-	模型判讀	未經獨立複評
-q.welfare.assistance.support.resident-insurance-plain-language	q.welfare.assistance.support.resident-insurance	plain-language	通過	題幹用到的專有名詞在說明欄解釋：居民團體保險指政府為轄內全體居民投保的團體意外或醫療保險。	-	模型判讀	未經獨立複評
-q.welfare.assistance.support.resident-insurance-single-proposition	q.welfare.assistance.support.resident-insurance	single-proposition	通過	題幹只問「擴大為轄內居民投保的團體保險」這一個政策方向，說明列出的新開辦、增加保險項目與提高保險金額都是擴大的做法	-	模型判讀	未經獨立複評
-q.welfare.assistance.support.resident-insurance-uniform-terms	q.welfare.assistance.support.resident-insurance	uniform-terms	通過	題幹與說明的對象用詞對應詞表的「居民團體保險」，與配題主張對象欄中屬於本面向的名稱相同	-	模型判讀	未經獨立複評
 q.welfare.basic-income-answerable	q.welfare.basic-income	answerable	通過	題幹以「應」詢問是否採行一個政策方向，支持者可選同意、反對者可選不同意，題幹與說明都沒有暗示哪一方正確	-	模型判讀	未經獨立複評
 q.welfare.basic-income-no-evaluative-words	q.welfare.basic-income	no-evaluative-words	通過	題幹與說明沒有褒貶、情緒或誇飾用語，已比對評價詞清單（大力、積極、有效、合理、荒謬、偉大、徹底、全力、務實、堅定、堅持、持續、亂象、失敗、美好、驚人、超低、神山、最好、最差）	-	模型判讀	未經獨立複評
 q.welfare.basic-income-no-identity	q.welfare.basic-income	no-identity	通過	題幹與說明不含 2026 直轄市長、縣市長選舉參選者的姓名、族名、黨名與 aliases.tsv 登錄的詞，也不含參選者自訂的計畫名稱	-	模型判讀	未經獨立複評
@@ -1756,6 +1749,13 @@ q.welfare.national-pension-no-presupposition	q.welfare.national-pension	no-presu
 q.welfare.national-pension-plain-language	q.welfare.national-pension	plain-language	通過	題幹用到的專有名詞在說明欄解釋：國民年金是沒有參加其他社會保險的 25 歲到 65 歲國民參加的年金保險，給付包括老年年金、身心障礙年金與遺屬年金。	-	模型判讀	未經獨立複評
 q.welfare.national-pension-single-proposition	q.welfare.national-pension	single-proposition	通過	題幹只問調高「國民年金給付」這一個政策方向	-	模型判讀	未經獨立複評
 q.welfare.national-pension-uniform-terms	q.welfare.national-pension	uniform-terms	通過	對象用詞對應詞表的「國民年金給付」，與配題主張的對象欄使用同一個詞	-	模型判讀	未經獨立複評
+q.welfare.resident-insurance-answerable	q.welfare.resident-insurance	answerable	通過	題幹以「應」詢問是否採行一個政策方向，支持者可選同意、反對者可選不同意，題幹與說明都沒有暗示哪一方正確	-	模型判讀	未經獨立複評
+q.welfare.resident-insurance-no-evaluative-words	q.welfare.resident-insurance	no-evaluative-words	通過	題幹與說明沒有褒貶、情緒或誇飾用語，已比對評價詞清單（大力、積極、有效、合理、荒謬、偉大、徹底、全力、務實、堅定、堅持、持續、亂象、失敗、美好、驚人、超低、神山、最好、最差）	-	模型判讀	未經獨立複評
+q.welfare.resident-insurance-no-identity	q.welfare.resident-insurance	no-identity	通過	題幹與說明不含 2026 直轄市長、縣市長選舉參選者的姓名、族名、黨名與 aliases.tsv 登錄的詞，也不含參選者自訂的計畫名稱	-	模型判讀	未經獨立複評
+q.welfare.resident-insurance-no-presupposition	q.welfare.resident-insurance	no-presupposition	通過	題幹只陳述要表態的政策，沒有把有爭議的事實寫成前提	-	模型判讀	未經獨立複評
+q.welfare.resident-insurance-plain-language	q.welfare.resident-insurance	plain-language	通過	題幹用到的專有名詞在說明欄解釋：居民團體保險指政府為轄內全體居民投保的團體意外或醫療保險。	-	模型判讀	未經獨立複評
+q.welfare.resident-insurance-single-proposition	q.welfare.resident-insurance	single-proposition	通過	題幹只問「擴大為轄內居民投保的團體保險」這一個政策方向，說明列出的新開辦、增加保險項目與提高保險金額都是擴大的做法	-	模型判讀	未經獨立複評
+q.welfare.resident-insurance-uniform-terms	q.welfare.resident-insurance	uniform-terms	通過	題幹與說明的對象用詞對應詞表的「居民團體保險」，與配題主張對象欄中屬於本面向的名稱相同	-	模型判讀	未經獨立複評
 q.welfare.senior-answerable	q.welfare.senior	answerable	通過	題幹以「應」詢問是否採行一個政策方向，支持者可選同意、反對者可選不同意，題幹與說明都沒有暗示哪一方正確	-	模型判讀	未經獨立複評
 q.welfare.senior-no-evaluative-words	q.welfare.senior	no-evaluative-words	通過	題幹與說明沒有褒貶、情緒或誇飾用語，已比對評價詞清單（大力、積極、有效、合理、荒謬、偉大、徹底、全力、務實、堅定、堅持、持續、亂象、失敗、美好、驚人、超低、神山、最好、最差）	-	模型判讀	未經獨立複評
 q.welfare.senior-no-identity	q.welfare.senior	no-identity	通過	題幹與說明不含 2026 直轄市長、縣市長選舉參選者的姓名、族名、黨名與 aliases.tsv 登錄的詞，也不含參選者自訂的計畫名稱	-	模型判讀	未經獨立複評

@@ -65,11 +65,11 @@ q.education.curriculum.review	education.curriculum.review	-	政府應重新檢�
 q.education.curriculum.textbooks	education.curriculum.textbooks	-	教科書應由多家出版社依課綱各自編寫，由學校自行選用。	這種制度稱為一綱多本，同一份課程綱要由多家出版社各自編寫教科書，經教育部審定後由學校從中選用。相反的主張是一綱一本，每個科目全國使用同一套教科書。	-	1	全部	1
 q.education.digital-skills	education.digital-skills	-	政府應推動各年齡層的人工智慧教育。	人工智慧教育指教導人工智慧的原理與應用，各年齡層包括在學學生與離開學校的成人。	-	1	全部	1
 q.education.experimental	education.experimental	-	政府應放寬實驗教育的申請限制。	實驗教育指不在一般學校上課、由家長或團體依自己的規劃實施的教育，例如在家自學的個人實驗教育。2022 年選舉時，《高級中等以下教育階段非學校型態實驗教育實施條例》規定，個人實驗教育由學生的法定代理人向直轄市或縣市主管機關申請。	-	1	全部	1
+q.education.financial-aid	education.financial-aid	-	政府應只對經濟弱勢的學生減免學雜費。	學雜費指學生繳交的學費與雜費。只對經濟弱勢的學生減免指依家庭所得或身分決定是否減免，例如大專校院依家庭年所得補助弱勢學生的學雜費。相反的主張是全面免除，公私立各級學校都不向學生收取學雜費。	-	1	全部	2
+q.education.financial-aid.grants	education.financial-aid	-	政府應擴大學生的就學補助。	就學補助指政府發給學生的獎學金、助學金、教育津貼與就學費用補助，包括依身分、成績、表現或家庭經濟狀況發給的項目，例如經濟弱勢、新住民子女與偏鄉學生的補助。擴大包括提高金額與增加名額。	-	1	全部	2
 q.education.food-agri	education.food-agri	-	政府應擴大推動學校與社區的食農教育。	食農教育指認識食物從產地到餐桌的過程、農業生產與飲食文化的教育，例如農事體驗與使用在地食材的課程。	-	1	全部	1
 q.education.higher.admissions	education.higher.admissions	-	大學應以考試成績分發作為主要的招生管道。	考試成績分發指依統一入學考試的成績與學生選填的志願分配學校與科系，2001 年以前的大學聯考採用這種方式。相反的主張是多元管道，在考試分發以外依在校成績、書面資料、面試或特殊專長招收學生。2022 年選舉時，大學的入學管道有特殊選才、繁星推薦、個人申請與分發入學。	-	1	全部	1
 q.education.higher.campuses	education.higher.campuses	-	政府應增設國立大學的校區與學院。	增設指國立大學在原有校地以外設立新的校區，或新設學院，例如在大學較少的縣市設立分校區。	-	1	全部	1
-q.education.higher.financial-aid	education.higher.financial-aid	-	政府應只對經濟弱勢的學生減免學雜費。	學雜費指學生繳交的學費與雜費。只對經濟弱勢的學生減免指依家庭所得或身分決定是否減免，例如大專校院依家庭年所得補助弱勢學生的學雜費。相反的主張是全面免除，公私立各級學校都不向學生收取學雜費。	-	1	全部	1
-q.education.higher.financial-aid.grants	education.higher.financial-aid	-	政府應擴大學生的就學補助。	就學補助指政府發給學生的獎學金、助學金、教育津貼與就學費用補助，包括依身分、成績、表現或家庭經濟狀況發給的項目，例如經濟弱勢、新住民子女與偏鄉學生的補助。擴大包括提高金額與增加名額。	-	1	全部	1
 q.education.higher.international	education.higher.international	-	政府應擴大大學的國際化。	大學國際化指大學招收國際學生、提供國際學生的住宿與課程，以及與外國大學的教學與研究合作。	-	1	全部	1
 q.education.higher.overseas	education.higher.overseas	-	政府應增加學生海外學習的補助。	海外學習包括出國留學、交換學生與海外研習，補助包括獎學金與專門設立的基金。	-	1	全部	1
 q.education.higher.spending	education.higher.spending	-	政府應提高教育經費。	教育經費指政府編列給各級學校與教育機關的經費。	-	1	全部	1

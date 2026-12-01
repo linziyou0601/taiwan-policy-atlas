@@ -35,8 +35,8 @@ q.economy.industry.rd-incentive-liberal-economy	q.economy.industry.rd-incentive	
 q.economy.industry.sme-liberal-economy	q.economy.industry.sme	liberal-economy	-1	0.5	同意表示由政府以政策扶植特定產業，往政府介入一極；題目只涵蓋部分產業，因此只是間接相關	模型判讀	未經獨立複評
 q.economy.industry.tech-liberal-economy	q.economy.industry.tech	liberal-economy	-1	0.5	同意表示由政府扶植特定產業，往政府介入一極	模型判讀	未經獨立複評
 q.economy.tax.wage-credit-liberal-economy	q.economy.tax.wage-credit	liberal-economy	-1	0.5	同意表示以租稅工具引導企業薪資決策，往政府介入一極	模型判讀	未經獨立複評
-q.education.higher.financial-aid.need-based-fiscal-restraint	q.education.higher.financial-aid.need-based	fiscal-restraint	-1	0.5	同意表示增加政府支出，往擴張支出一極	模型判讀	未經獨立複評
-q.education.higher.financial-aid.need-based-welfare	q.education.higher.financial-aid.need-based	welfare	1	1	同意表示擴大公共給付或照顧，往擴大福利一極	模型判讀	未經獨立複評
+q.education.financial-aid.need-based-fiscal-restraint	q.education.financial-aid.need-based	fiscal-restraint	-1	0.5	同意表示增加政府支出，往擴張支出一極	模型判讀	未經獨立複評
+q.education.financial-aid.need-based-welfare	q.education.financial-aid.need-based	welfare	1	1	同意表示擴大公共給付或照顧，往擴大福利一極	模型判讀	未經獨立複評
 q.education.higher.overseas-fiscal-restraint	q.education.higher.overseas	fiscal-restraint	-1	0.5	同意表示增加政府支出，往擴張支出一極	模型判讀	未經獨立複評
 q.education.higher.private-tuition-fiscal-restraint	q.education.higher.private-tuition	fiscal-restraint	-1	0.5	同意表示增加政府支出，往擴張支出一極	模型判讀	未經獨立複評
 q.education.higher.private-tuition-welfare	q.education.higher.private-tuition	welfare	1	1	同意表示擴大公共給付或照顧，往擴大福利一極	模型判讀	未經獨立複評

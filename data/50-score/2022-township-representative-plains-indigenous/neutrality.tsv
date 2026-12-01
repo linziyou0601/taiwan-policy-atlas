@@ -132,13 +132,13 @@ q.education.bilingual-no-presupposition	q.education.bilingual	no-presupposition	
 q.education.bilingual-plain-language	q.education.bilingual	plain-language	通過	題幹用到的專有名詞在說明欄解釋：雙語教育指學校以中文與英文進行部分學科的教學，並營造使用英文的校園環境。	-	模型判讀	未經獨立複評
 q.education.bilingual-single-proposition	q.education.bilingual	single-proposition	通過	題幹只問「雙語教育」這一個政策方向	-	模型判讀	未經獨立複評
 q.education.bilingual-uniform-terms	q.education.bilingual	uniform-terms	通過	對象用詞對應詞表的「雙語教育」，與配題主張的對象欄使用同一個詞	-	模型判讀	未經獨立複評
-q.education.higher.financial-aid.grants-answerable	q.education.higher.financial-aid.grants	answerable	通過	題幹以「應」詢問是否採行一個政策方向，支持者可選同意、反對者可選不同意，題幹與說明都沒有暗示哪一方正確	-	模型判讀	未經獨立複評
-q.education.higher.financial-aid.grants-no-evaluative-words	q.education.higher.financial-aid.grants	no-evaluative-words	通過	題幹與說明沒有褒貶、情緒或誇飾用語，已比對評價詞清單（大力、積極、有效、合理、荒謬、偉大、徹底、全力、務實、堅定、堅持、持續、亂象、失敗、美好、驚人、超低、神山、最好、最差）	-	模型判讀	未經獨立複評
-q.education.higher.financial-aid.grants-no-identity	q.education.higher.financial-aid.grants	no-identity	通過	題幹與說明不含 2022 平地原住民鄉鎮市民代表選舉參選者的姓名、族名、黨名與 aliases.tsv 登錄的詞，也不含參選者自訂的計畫名稱	-	模型判讀	未經獨立複評
-q.education.higher.financial-aid.grants-no-presupposition	q.education.higher.financial-aid.grants	no-presupposition	通過	題幹只陳述要表態的政策，沒有把有爭議的事實寫成前提，現況只寫在說明欄	-	模型判讀	未經獨立複評
-q.education.higher.financial-aid.grants-plain-language	q.education.higher.financial-aid.grants	plain-language	通過	題幹用到的專有名詞在說明欄解釋：就學補助的項目、發給的依據與擴大的方式	-	模型判讀	未經獨立複評
-q.education.higher.financial-aid.grants-single-proposition	q.education.higher.financial-aid.grants	single-proposition	通過	題幹只問擴大「就學補助」這一個方向，獎學金、助學金與教育津貼都是政府發給學生的就學補助	-	模型判讀	未經獨立複評
-q.education.higher.financial-aid.grants-uniform-terms	q.education.higher.financial-aid.grants	uniform-terms	通過	對象用詞對應詞表的「就學補助」，與配題主張的對象欄使用同一個詞；部分主張的對象是「弱勢助學」，即依家庭經濟狀況發給的就學補助，屬於同一概念的子項	-	模型判讀	未經獨立複評
+q.education.financial-aid.grants-answerable	q.education.financial-aid.grants	answerable	通過	題幹以「應」詢問是否採行一個政策方向，支持者可選同意、反對者可選不同意，題幹與說明都沒有暗示哪一方正確	-	模型判讀	未經獨立複評
+q.education.financial-aid.grants-no-evaluative-words	q.education.financial-aid.grants	no-evaluative-words	通過	題幹與說明沒有褒貶、情緒或誇飾用語，已比對評價詞清單（大力、積極、有效、合理、荒謬、偉大、徹底、全力、務實、堅定、堅持、持續、亂象、失敗、美好、驚人、超低、神山、最好、最差）	-	模型判讀	未經獨立複評
+q.education.financial-aid.grants-no-identity	q.education.financial-aid.grants	no-identity	通過	題幹與說明不含 2022 平地原住民鄉鎮市民代表選舉參選者的姓名、族名、黨名與 aliases.tsv 登錄的詞，也不含參選者自訂的計畫名稱	-	模型判讀	未經獨立複評
+q.education.financial-aid.grants-no-presupposition	q.education.financial-aid.grants	no-presupposition	通過	題幹只陳述要表態的政策，沒有把有爭議的事實寫成前提，現況只寫在說明欄	-	模型判讀	未經獨立複評
+q.education.financial-aid.grants-plain-language	q.education.financial-aid.grants	plain-language	通過	題幹用到的專有名詞在說明欄解釋：就學補助的項目、發給的依據與擴大的方式	-	模型判讀	未經獨立複評
+q.education.financial-aid.grants-single-proposition	q.education.financial-aid.grants	single-proposition	通過	題幹只問擴大「就學補助」這一個方向，獎學金、助學金與教育津貼都是政府發給學生的就學補助	-	模型判讀	未經獨立複評
+q.education.financial-aid.grants-uniform-terms	q.education.financial-aid.grants	uniform-terms	通過	對象用詞對應詞表的「就學補助」，與配題主張的對象欄使用同一個詞；部分主張的對象是「弱勢助學」，即依家庭經濟狀況發給的就學補助，屬於同一概念的子項	-	模型判讀	未經獨立複評
 q.education.lifelong-answerable	q.education.lifelong	answerable	通過	題幹以「應」詢問是否採行一個政策方向，支持者可選同意、反對者可選不同意，題幹與說明都沒有暗示哪一方正確	-	模型判讀	未經獨立複評
 q.education.lifelong-no-evaluative-words	q.education.lifelong	no-evaluative-words	通過	題幹與說明沒有褒貶、情緒或誇飾用語，已比對評價詞清單（大力、積極、有效、合理、荒謬、偉大、徹底、全力、務實、堅定、堅持、持續、亂象、失敗、美好、驚人、超低、神山、最好、最差）	-	模型判讀	未經獨立複評
 q.education.lifelong-no-identity	q.education.lifelong	no-identity	通過	題幹與說明不含 2022 平地原住民鄉鎮市民代表選舉參選者的姓名、族名、黨名與 aliases.tsv 登錄的詞，也不含參選者自訂的計畫名稱	-	模型判讀	未經獨立複評

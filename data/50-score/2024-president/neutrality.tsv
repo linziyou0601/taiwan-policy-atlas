@@ -286,13 +286,13 @@ q.education.curriculum.review-no-presupposition	q.education.curriculum.review	no
 q.education.curriculum.review-plain-language	q.education.curriculum.review	plain-language	通過	題幹用到的專有名詞在說明欄解釋：課綱指十二年國民基本教育課程綱要，於 108 學年度起實施。	-	模型判讀	未經獨立複評
 q.education.curriculum.review-single-proposition	q.education.curriculum.review	single-proposition	通過	題幹只問「課程綱要」這一個政策方向	-	模型判讀	未經獨立複評
 q.education.curriculum.review-uniform-terms	q.education.curriculum.review	uniform-terms	通過	對象用詞對應詞表的「課程綱要」，與配題主張的對象欄使用同一個詞	-	模型判讀	未經獨立複評
-q.education.higher.financial-aid.need-based-answerable	q.education.higher.financial-aid.need-based	answerable	通過	題幹以「應」詢問是否採行一個政策方向，支持者可選同意、反對者可選不同意，題幹與說明都沒有暗示哪一方正確	-	模型判讀	未經獨立複評
-q.education.higher.financial-aid.need-based-no-evaluative-words	q.education.higher.financial-aid.need-based	no-evaluative-words	通過	題幹與說明沒有褒貶、情緒或誇飾用語，已比對評價詞清單（大力、積極、有效、合理、荒謬、偉大、徹底、全力、務實、堅定、堅持、持續、亂象、失敗、美好、驚人、超低、神山、最好、最差）	-	模型判讀	未經獨立複評
-q.education.higher.financial-aid.need-based-no-identity	q.education.higher.financial-aid.need-based	no-identity	通過	題幹與說明不含候選人姓名、黨名、aliases.tsv 登錄的口號，也不含候選人自訂的計畫名稱	-	模型判讀	未經獨立複評
-q.education.higher.financial-aid.need-based-no-presupposition	q.education.higher.financial-aid.need-based	no-presupposition	通過	題幹只陳述要表態的政策，沒有把有爭議的事實寫成前提	-	模型判讀	未經獨立複評
-q.education.higher.financial-aid.need-based-plain-language	q.education.higher.financial-aid.need-based	plain-language	通過	題幹用到的專有名詞在說明欄解釋：弱勢助學指政府依家庭所得補助經濟弱勢學生的學雜費與生活費。	-	模型判讀	未經獨立複評
-q.education.higher.financial-aid.need-based-single-proposition	q.education.higher.financial-aid.need-based	single-proposition	通過	題幹只問提高「弱勢助學」補助這一個做法	-	模型判讀	未經獨立複評
-q.education.higher.financial-aid.need-based-uniform-terms	q.education.higher.financial-aid.need-based	uniform-terms	通過	題幹與說明使用詞表的「弱勢助學」，與配題主張的對象欄相同	-	模型判讀	未經獨立複評
+q.education.financial-aid.need-based-answerable	q.education.financial-aid.need-based	answerable	通過	題幹以「應」詢問是否採行一個政策方向，支持者可選同意、反對者可選不同意，題幹與說明都沒有暗示哪一方正確	-	模型判讀	未經獨立複評
+q.education.financial-aid.need-based-no-evaluative-words	q.education.financial-aid.need-based	no-evaluative-words	通過	題幹與說明沒有褒貶、情緒或誇飾用語，已比對評價詞清單（大力、積極、有效、合理、荒謬、偉大、徹底、全力、務實、堅定、堅持、持續、亂象、失敗、美好、驚人、超低、神山、最好、最差）	-	模型判讀	未經獨立複評
+q.education.financial-aid.need-based-no-identity	q.education.financial-aid.need-based	no-identity	通過	題幹與說明不含候選人姓名、黨名、aliases.tsv 登錄的口號，也不含候選人自訂的計畫名稱	-	模型判讀	未經獨立複評
+q.education.financial-aid.need-based-no-presupposition	q.education.financial-aid.need-based	no-presupposition	通過	題幹只陳述要表態的政策，沒有把有爭議的事實寫成前提	-	模型判讀	未經獨立複評
+q.education.financial-aid.need-based-plain-language	q.education.financial-aid.need-based	plain-language	通過	題幹用到的專有名詞在說明欄解釋：弱勢助學指政府依家庭所得補助經濟弱勢學生的學雜費與生活費。	-	模型判讀	未經獨立複評
+q.education.financial-aid.need-based-single-proposition	q.education.financial-aid.need-based	single-proposition	通過	題幹只問提高「弱勢助學」補助這一個做法	-	模型判讀	未經獨立複評
+q.education.financial-aid.need-based-uniform-terms	q.education.financial-aid.need-based	uniform-terms	通過	題幹與說明使用詞表的「弱勢助學」，與配題主張的對象欄相同	-	模型判讀	未經獨立複評
 q.education.higher.overseas-answerable	q.education.higher.overseas	answerable	通過	題幹以「應」詢問是否採行一個政策方向，支持者可選同意、反對者可選不同意，題幹與說明都沒有暗示哪一方正確	-	模型判讀	未經獨立複評
 q.education.higher.overseas-no-evaluative-words	q.education.higher.overseas	no-evaluative-words	通過	題幹與說明沒有褒貶、情緒或誇飾用語，已比對評價詞清單（大力、積極、有效、合理、荒謬、偉大、徹底、全力、務實、堅定、堅持、持續、亂象、失敗、美好、驚人、超低、神山、最好、最差）	-	模型判讀	未經獨立複評
 q.education.higher.overseas-no-identity	q.education.higher.overseas	no-identity	通過	題幹與說明不含候選人姓名、黨名、aliases.tsv 登錄的口號，也不含候選人自訂的計畫名稱	-	模型判讀	未經獨立複評

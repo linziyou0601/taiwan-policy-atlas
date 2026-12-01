@@ -8,7 +8,7 @@ q.culture.language.indigenous-digital	culture.language.indigenous-digital	-	政�
 q.culture.language.indigenous-revitalization	culture.language.indigenous-revitalization	-	政府應增加族語復振的資源。	族語指原住民族的語言，復振指讓族語重新被學習與使用。資源包括族語教材與出版、族語教師與族語推廣人員的人力與待遇，以及部落、教會等地方的族語學習據點。	-	1	全部	1
 q.culture.sports.athletes.board-seats	culture.sports.athletes	q.culture.sports.athletes.indigenous	各單項體育協會的理監事應保障原住民名額。	單項體育協會指管理田徑、棒球等個別運動的全國性團體，理監事負責協會的決策與監督。	中立、同意、非常同意	0.5	全部	1
 q.culture.sports.athletes.indigenous	culture.sports.athletes	-	政府應增加培育原住民競技運動人才的經費與資源。	競技運動人才指競技選手與運動專業人才。培育包括訓練與參賽補助、從基層到國家代表隊的培訓體系，以及退役選手的就業協助。	-	1	全部	1
-q.education.higher.financial-aid.indigenous	education.higher.financial-aid	-	政府應提高原住民學生的學雜費減免。	學雜費指學生繳交的學費與雜費，減免可以是減收一部分或全額免除。	-	1	全部	1
+q.education.financial-aid.indigenous	education.financial-aid	-	政府應提高原住民學生的學雜費減免。	學雜費指學生繳交的學費與雜費，減免可以是減收一部分或全額免除。	-	1	全部	2
 q.education.higher.student-loans.indigenous	education.higher.student-loans	-	政府應免除原住民學生就學貸款的利息。	就學貸款指學生向銀行借款繳納學雜費，畢業後分期償還的貸款。免除利息指由政府負擔全部利息。	-	1	全部	1
 q.education.teachers.indigenous	education.teachers.indigenous	-	政府應增加對原住民族師資的投入。	原住民族師資指原住民族教育、族語教學與原鄉學校的教師。投入包括師資的培育與進修，以及提高教師的薪資與鐘點費。	-	1	全部	1
 q.education.teachers.indigenous.pay	education.teachers.indigenous	q.education.teachers.indigenous	政府應提高原住民族教師的待遇。	待遇包括薪資與鐘點費，鐘點費指依授課節數發給的報酬。	中立、同意、非常同意	0.5	全部	1

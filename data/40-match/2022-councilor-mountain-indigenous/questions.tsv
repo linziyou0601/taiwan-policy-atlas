@@ -21,8 +21,8 @@ q.economy.industry.digital	economy.industry.digital	-	政府應以政策推動�
 q.economy.industry.startups	economy.industry.startups	-	政府應以政策扶植新創企業。	新創企業指成立不久、以新技術或新模式經營的公司，扶植包括補助、改善天使投資環境、放寬募資規定與設立新創基地。天使投資指個人投資剛起步的公司。	-	1	全部	1
 q.economy.public-enterprise.business	economy.public-enterprise	-	公營事業應擴大經營的業務與產品。	公營事業指政府經營或持股超過一半的事業，例如地方政府經營的酒廠。擴大經營包括開發新產品、拓展市場、多角化經營與設立子公司。	-	1	全部	1
 q.education.character	education.character	-	政府應加強學校的品德教育。	品德教育指培養學生誠實、尊重、負責等品格與道德的教學。	-	1	全部	1
+q.education.financial-aid.student-aid	education.financial-aid	-	政府應擴大原住民學生的就學補助。	就學補助指政府發給學生的獎學金、助學金與就學費用補助，包括依身分、成績、表現或家庭經濟狀況發給的項目。擴大包括提高金額與增加名額。	-	1	全部	2
 q.education.food-agri	education.food-agri	-	政府應擴大推動學校與社區的食農教育。	食農教育指認識食物從產地到餐桌的過程、農業生產與飲食文化的教育，例如農事體驗與使用在地食材的課程。	-	1	全部	1
-q.education.higher.financial-aid.student-aid	education.higher.financial-aid	-	政府應擴大原住民學生的就學補助。	就學補助指政府發給學生的獎學金、助學金與就學費用補助，包括依身分、成績、表現或家庭經濟狀況發給的項目。擴大包括提高金額與增加名額。	-	1	全部	1
 q.education.lifelong	education.lifelong	-	政府應增加終身學習的公共資源。	終身學習指離開學校後繼續學習。公共資源包括社區的免費課程與講座、公共圖書館、終身學習機構，以及提供親職與家庭課程的家庭教育。	-	1	全部	1
 q.education.school.after-school	education.school.after-school	-	政府應增加國中小學生課後照顧的服務。	課後照顧指國中小學生放學後由學校、社區或民間團體提供的照顧與課業輔導。	-	1	全部	1
 q.education.school.digital	education.school.digital	-	政府應增加建置智慧校園的投入。	智慧校園指以網路、平板電腦與人工智慧等數位科技輔助教學的校園，投入包括更新數位教學設備與校園網路。	-	1	全部	1

@@ -21,7 +21,7 @@ q.economy.industry.startups	economy.industry.startups	-	政府應以政策扶植
 q.economy.industry.startups.funding	economy.industry.startups	q.economy.industry.startups	政府應增加對創業者的貸款與補助。	創業貸款指政府提供或補貼利息、給創業者的貸款，例如青年創業貸款；補助指政府發給創業者的現金補助。增加包括提高貸款額度與補助金額、降低貸款利率，以及放寬申請資格。	中立、同意、非常同意	0.5	全部	1
 q.education.bilingual	education.bilingual	-	政府應推動各級學校的雙語教育。	雙語教育指學校以中文與英文進行部分學科的教學，並營造使用英文的校園環境。	-	1	全部	1
 q.education.digital-skills	education.digital-skills	-	政府應推動各年齡層的人工智慧教育。	人工智慧教育指教導人工智慧的原理與應用，各年齡層包括在學學生與離開學校的成人。	-	1	全部	1
-q.education.higher.financial-aid.student-aid	education.higher.financial-aid	-	政府應擴大原住民學生的就學補助。	就學補助指政府發給學生的獎學金、助學金與就學費用補助，包括依身分、成績、表現或家庭經濟狀況發給的項目。擴大包括提高金額與增加名額。	-	1	全部	1
+q.education.financial-aid.student-aid	education.financial-aid	-	政府應擴大原住民學生的就學補助。	就學補助指政府發給學生的獎學金、助學金與就學費用補助，包括依身分、成績、表現或家庭經濟狀況發給的項目。擴大包括提高金額與增加名額。	-	1	全部	2
 q.education.higher.overseas	education.higher.overseas	-	政府應增加學生海外學習的補助。	海外學習包括出國留學、交換學生與海外研習，補助包括獎學金與專門設立的基金。	-	1	全部	1
 q.education.higher.vocational	education.higher.vocational	-	政府應增加對技職教育的投入。	技職教育指培養專業技術與職業能力的教育，包括高職、科技大學與技術學院。	-	1	全部	1
 q.education.international	education.international	-	政府應擴大各級學校的國際教育。	國際教育指讓學生認識其他國家的文化與國際議題的教育，做法包括國際營隊、海外參訪、與外國學校的交流，以及設立推動國際教育的專責單位。	-	1	全部	1

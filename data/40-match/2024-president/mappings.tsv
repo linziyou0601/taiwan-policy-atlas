@@ -106,7 +106,7 @@ national-2-025-m1	national-2-025	education.school.senior-high-fees	q.education.s
 national-2-026-m1	national-2-026	education.school.special	q.education.school.special	1	強烈支持	1	原文直接提出挹注資源提升特教品質，與題目命題相同	挹注資源提升特教品質	模型判讀	未經獨立複評
 national-2-027-m1	national-2-027	education.higher.private-tuition	q.education.higher.private-tuition	1	強烈支持	0.5	原文直接提出補助私立大專學雜費	補助私立大專院校學生3.5萬/年學雜費	模型判讀	未經獨立複評
 national-2-027-m2	national-2-027	education.higher.private-tuition	q.education.higher.private-tuition.amount	1	反對	0.5	原文提出的金額是每年 3.5 萬元，低於子題的 5 萬元，判為反對。原文沒有表態拒絕更高金額，因此不判強烈反對	3.5萬/年	模型判讀	未經獨立複評
-national-2-028-m1	national-2-028	education.higher.financial-aid	q.education.higher.financial-aid.need-based	1	強烈支持	1	原文提出公立大專院校弱勢助學最高達每年 2 萬元，是提高弱勢助學的具體做法	公立大專院校弱勢助學最高達2萬/年	模型判讀	未經獨立複評
+national-2-028-m1	national-2-028	education.financial-aid	q.education.financial-aid.need-based	2	強烈支持	1	原文提出公立大專院校弱勢助學最高達每年 2 萬元，是提高弱勢助學的具體做法	公立大專院校弱勢助學最高達2萬/年	模型判讀	未經獨立複評
 national-2-029-m1	national-2-029	education.higher.spending	q.education.higher.spending	1	支持	1	投資高教與提高高教經費方向相同，原文沒有寫出規模，判為支持	投資高教品質	模型判讀	未經獨立複評
 national-2-030-m1	national-2-030	education.higher.overseas	q.education.higher.overseas	1	強烈支持	1	原文在投資未來世代的政見中提出設立百億海外圓夢基金，與題目命題相同	設立百億海外圓夢基金	模型判讀	未經獨立複評
 national-2-031-m1	national-2-031	education.higher.vocational	q.education.higher.vocational	1	強烈支持	1	原文直接提出擴大投資技職教育，與題目命題相同	擴大投資技職教育	模型判讀	未經獨立複評

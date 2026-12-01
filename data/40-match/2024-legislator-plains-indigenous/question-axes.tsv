@@ -9,8 +9,8 @@ q.culture.export.indigenous-fiscal-restraint	q.culture.export.indigenous	fiscal-
 q.culture.language.indigenous-digital-fiscal-restraint	q.culture.language.indigenous-digital	fiscal-restraint	-1	0.5	同意表示增加政府支出，往擴張支出一極	模型判讀	未經獨立複評
 q.culture.language.indigenous-revitalization-fiscal-restraint	q.culture.language.indigenous-revitalization	fiscal-restraint	-1	0.5	同意表示增加政府支出，往擴張支出一極	模型判讀	未經獨立複評
 q.culture.sports.athletes.indigenous-fiscal-restraint	q.culture.sports.athletes.indigenous	fiscal-restraint	-1	0.5	同意表示增加政府支出，往擴張支出一極	模型判讀	未經獨立複評
-q.education.higher.financial-aid.indigenous-fiscal-restraint	q.education.higher.financial-aid.indigenous	fiscal-restraint	-1	0.5	同意表示增加政府支出，往擴張支出一極	模型判讀	未經獨立複評
-q.education.higher.financial-aid.indigenous-welfare	q.education.higher.financial-aid.indigenous	welfare	1	1	同意表示擴大公共給付或照顧，往擴大福利一極	模型判讀	未經獨立複評
+q.education.financial-aid.indigenous-fiscal-restraint	q.education.financial-aid.indigenous	fiscal-restraint	-1	0.5	同意表示增加政府支出，往擴張支出一極	模型判讀	未經獨立複評
+q.education.financial-aid.indigenous-welfare	q.education.financial-aid.indigenous	welfare	1	1	同意表示擴大公共給付或照顧，往擴大福利一極	模型判讀	未經獨立複評
 q.education.higher.student-loans.indigenous-fiscal-restraint	q.education.higher.student-loans.indigenous	fiscal-restraint	-1	0.5	同意表示增加政府支出，往擴張支出一極	模型判讀	未經獨立複評
 q.education.higher.student-loans.indigenous-welfare	q.education.higher.student-loans.indigenous	welfare	1	0.5	同意表示擴大對學生的公共給付，往擴大福利一極；題目只涵蓋就學貸款，因此只是間接相關	模型判讀	未經獨立複評
 q.education.teachers.indigenous-fiscal-restraint	q.education.teachers.indigenous	fiscal-restraint	-1	0.5	同意表示增加政府支出，往擴張支出一極，權重較低是因為支出只是達成題目的手段	模型判讀	未經獨立複評
